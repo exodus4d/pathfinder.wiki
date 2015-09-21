@@ -1,13 +1,44 @@
-### Config Files
 
-The pathfinder.ini file is the most important here. It uses a namespaced `[header]` syntax to define setting blocks and structure. Here are some config options of note:
+#### Pregame
+Make sure all the above stuff is installed. Here is a shortcut for Debian/Ubuntu. Configuration help is not included.
+```bash
+sudo apt-get install -y php5 php5-gd ruby ruby-dev mysql-server nginx && gem install compass
+```
 
-* `BASE` is the full filesystem path to the application root on your server
-* `URL` Is the URL to your app, without a trailing slash.
-* `DB_DNS` Is a DSN format connection URI. You set your database engine type, host, and port here. You can set other options in this DSN, but make sure that you do not set any options that corrospond to the DB_* settings directly below this one.
-* `DB_CCP_DNS` This is the same as the mainDB connection defined above it, but this db connection maps to a hosted copy of the Eve SDE
-* `SMTP_*` These are used to send out emails, you will need an SMTP server login to make this work.
+#### Main Install
 
-## Run the Site Cron
+Navigate to your desired install location and `git clone` the repo: 
 
-Visit your newly installed site and navigate to `/cron` to have the cron build out the missing automated data. If this page times out, its usually OK. The Data will be continue to import in the background.
+```bash
+git clone https://github.com/exodus4d/pathfinder.git .
+```
+
+#### Bootstrapping the Main DB - Clean Data Export [CDE]
+Download and import the [CDE](https://gist.github.com/exodus4d/a31d5d283f77e8a229e2)
+
+> Make sure, that all column `indexes` and foreign `key constraints` have been imported correct!
+Otherwise you will get DB errors and the cache engine can not track all tables (Models), which may result in bad performance!
+
+#### Bootstrapping the (*CCP*) Static Data Export [SDE]
+
+You also need to import the Eve SDE into the database specified in the DB_CCP_* settings. You can do this like the following:
+```bash
+wget https://www.fuzzwork.co.uk/dump/mysql-latest.tar.bz2
+tar xf mysql-latest.tar.bz2
+cd mysql-{}/
+mysql -u -p __DATABASE_NAME__ < db_file.sql
+```
+
+> You don´t have to import *all* tables into your DB. *PATHFINDER* requires only the following:
+```
+- invtypes
+- mapconstellations
+- mapdenormalize
+- maplocationwormholeclasses
+- mapregions
+- mapsolarsystems
+```
+
+#### Configuring Nginx/Apache
+
+There are hundreds of guides on how to configure apache/nginx to serve PHP sites. Use Google if you need help with this.
