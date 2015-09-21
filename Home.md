@@ -4,4 +4,4 @@ This wiki contains additional development information and links. For all code-re
 
 ***
 - [Requirements](Requirements)
-- [Installation](Install)
+- [Installation](Install (beta))
