@@ -3,5 +3,5 @@
 This wiki contains additional development information and links. For all code-related documentation, please refer to the bundled documentation in repository or download.If you have still some unanswered questions left, feel free to contact me pathfinder@exodus4d.de.
 
 ***
-- [Requirements](requirements)
-- [Installation](install)
+- [Requirements](Requirements)
+- [Installation](Install)
