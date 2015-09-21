@@ -1,4 +1,4 @@
 - [Home](Home)
 - [Requirements](Requirements)
-- [Installation](Install (beta))
+- [Installation](Installation)
 - [Setup](Setup)
