@@ -1,4 +1,4 @@
-If you want to limit the number of new Accounts and/or prevent "unknown" users on your installation (e.g. for beta testing,...), you should configure/activate the *Invite System*. Any new account registration requires a valid, unique `registration key`.
+If you want to limit the number of new Accounts on your installation (e.g. for beta testing,...), you should configure/activate the *Invite System*. Any new account registration requires a valid, unique `registration key`.
 
 > Make sure, your *SMTP* Server is working correct. Registration Keys are send automatically
 
