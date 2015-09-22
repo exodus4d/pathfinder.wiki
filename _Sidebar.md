@@ -3,4 +3,5 @@
 - [Installation](Installation)
 - [Setup](Setup)
  - [Cronjob](Cronjob)
+ - [Invite System](Invite System)
 - [Build process](Build process)
