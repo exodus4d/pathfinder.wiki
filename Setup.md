@@ -1,6 +1,13 @@
+#### Backend (PHP)
 
+*PATHFINDER* is pretty easy to configure! If you are not planning "getting your hands dirty" with programming stuff,
+you don´t have to change a lot. All configuration files can be found here:
+- [config.ini](https://github.com/exodus4d/pathfinder/blob/master/app/config.ini) Main config **(DO NOT CHANGE)**
+- [pathfinder.ini](https://github.com/exodus4d/pathfinder/blob/master/app/pathfinder.ini) Pathfinder config
+- [cron.ini](https://github.com/exodus4d/pathfinder/blob/master/app/cron.ini) Cronjob config
+- [routes.ini](https://github.com/exodus4d/pathfinder/blob/master/app/routes.ini) Routes config **(DO NOT CHANGE)**
 
-### Config Files
+> The default configuration should be fine in most cases. Edit all values with caution!
 
 The pathfinder.ini file is the most important here. It uses a namespaced `[header]` syntax to define setting blocks and structure. Here are some config options of note:
 
@@ -10,6 +17,12 @@ The pathfinder.ini file is the most important here. It uses a namespaced `[heade
 * `DB_CCP_DNS` This is the same as the mainDB connection defined above it, but this db connection maps to a hosted copy of the Eve SDE
 * `SMTP_*` These are used to send out emails, you will need an SMTP server login to make this work.
 
-## Run the Site Cron
+#### Frontend (JS)
+There is **no** need to change any javascript configuration, except *Signature names* that can be changed/added
+- [init.js](https://github.com/exodus4d/pathfinder/blob/master/js/app/init.js) Main config **(DO NOT CHANGE)**
+- [signature_type.js](https://github.com/exodus4d/pathfinder/blob/master/js/app/config/signature_type.js) Signature mapping config **(DO NOT CHANGE)**
+- [system_effect](https://github.com/exodus4d/pathfinder/blob/master/js/app/config/system_effect.js) System effect config **(DO NOT CHANGE)**
 
-Visit your newly installed site and navigate to `/cron` to have the cron build out the missing automated data. If this page times out, its usually OK. The Data will be continue to import in the background.
+> If you found any *Signature Names* or other information missing in these files, please create an [Issue](https://github.com/exodus4d/pathfinder/issues) for that!
+I´ll try to fix it with the next release.
+If you still want to change anything in here, make sure to run the `build` process afterwards (see below).
