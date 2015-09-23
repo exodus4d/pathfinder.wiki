@@ -14,6 +14,8 @@ git clone https://github.com/exodus4d/pathfinder.git .
 ```
 
 #### Bootstrapping the Main DB - Clean Data Export [CDE]
+
+If using *PHPMyAdmin* you probably have to increase the max file size for upload `upload_max_filesize` to get it imported. Importing by  *SSH* is much more prefered.
 Download and import the [CDE](https://gist.github.com/exodus4d/a31d5d283f77e8a229e2)
 
 > Make sure, that all column `indexes` and foreign `key constraints` have been imported correct!
