@@ -10,7 +10,7 @@ sudo apt-get install -y php5 php5-gd ruby ruby-dev mysql-server nginx && sudo ge
 Navigate to your desired install location and `git clone` the repo: 
 
 ```bash
-git clone https://github.com/exodus4d/pathfinder.git .
+git clone https://github.com/exodus4d/pathfinder.git
 ```
 
 #### Bootstrapping the Main DB - Clean Data Export [CDE]
