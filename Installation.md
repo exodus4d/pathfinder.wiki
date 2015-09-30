@@ -25,7 +25,7 @@ Download and import the [CDE](https://gist.github.com/exodus4d/a31d5d283f77e8a22
 
 ```bash
 wget https://gist.github.com/exodus4d/a31d5d283f77e8a229e2/raw/7aad4098887e872a02719aae622e26dc4e54c0b0/pathfinder.sql
-mysql -u root -p pathfinder < pathfinder.sql // This will create a *pathfinder_clean* database and import the .sql file. Replace _root_ with your mysql user.
+mysql -u root -p pathfinder_clean < pathfinder.sql // This will create a *pathfinder_clean* database and import the .sql file. Replace _root_ with your mysql user.
 ```
 
 > Make sure, that all column `indexes` and foreign `key constraints` have been imported correct!
