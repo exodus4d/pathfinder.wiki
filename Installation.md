@@ -2,7 +2,7 @@
 #### Pregame
 Make sure all the above stuff is installed. Here is a shortcut for Debian/Ubuntu/Nginx. Configuration help is not included.
 ```bash
-sudo apt-get install -y php5 php5-gd ruby ruby-dev mysql-server nginx && gem install compass
+sudo apt-get install -y php5 php5-gd ruby ruby-dev mysql-server nginx && sudo gem install compass
 ```
 
 #### Main Install
