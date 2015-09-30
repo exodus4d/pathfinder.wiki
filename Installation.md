@@ -42,6 +42,7 @@ mysql -u root -p __DATABASE_NAME__ < db_file.sql // Upload the sql file. It migh
 ```
 
 > You don´t have to import *all* tables into your DB. *PATHFINDER* requires only the following:
+
 ```
 - invtypes
 - mapconstellations
@@ -50,6 +51,7 @@ mysql -u root -p __DATABASE_NAME__ < db_file.sql // Upload the sql file. It migh
 - mapregions
 - mapsolarsystems
 ```
+
 > You might need to rename theses tables in phpmyadmin (to change them to lowercase), because when you import them, they'll import as invTypes, mapConstellations etc~ (Notice the capital letters).
 
 #### Configuring Nginx/Apache
