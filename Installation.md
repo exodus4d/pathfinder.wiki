@@ -4,6 +4,10 @@ Make sure all the above stuff is installed. Here is a shortcut for Debian/Ubuntu
 ```bash
 sudo apt-get install -y php5 php5-gd ruby ruby-dev mysql-server nginx && sudo gem install compass
 ```
+If you are using **Apache**, just type that instead. (_So you don't install Nginx when you don't need it_)
+```bash
+sudo apt-get install -y php5 php5-gd ruby ruby-dev mysql-server && sudo gem install compass
+```
 
 #### Main Install
 
