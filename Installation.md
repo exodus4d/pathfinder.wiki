@@ -19,6 +19,11 @@ If using *PHPMyAdmin* you probably have to increase `upload_max_filesize` to get
 
 Download and import the [CDE](https://gist.github.com/exodus4d/a31d5d283f77e8a229e2)
 
+'''bash
+wget https://gist.github.com/exodus4d/a31d5d283f77e8a229e2/raw/7aad4098887e872a02719aae622e26dc4e54c0b0/pathfinder.sql
+mysql -u root -p pathfinder < pathfinder.sql // This will create a table *pathfinder_clean* and import the .sql file.
+'''
+
 > Make sure, that all column `indexes` and foreign `key constraints` have been imported correct!
 Otherwise you will get DB errors and the cache engine can not track all tables (Models), which may result in bad performance!
 
