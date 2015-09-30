@@ -38,6 +38,7 @@ You also need to import the Eve SDE into the database specified in the DB_CCP_* 
 wget https://www.fuzzwork.co.uk/dump/mysql-latest.tar.bz2
 tar xf mysql-latest.tar.bz2
 cd vanguard-[..] // go to the extracted folder
+mysql -u root -p -e "create database vanguard"; // Create the SDE database.
 mysql -u root -p __DATABASE_NAME__ < db_file.sql // Upload the sql file. It might be named like "mysql56-vanguard-[...].sql", Also replace "root" with your mysql user.
 ```
 
