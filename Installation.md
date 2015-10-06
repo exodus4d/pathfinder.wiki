@@ -21,10 +21,10 @@ git clone https://github.com/exodus4d/pathfinder.git
 
 If using *PHPMyAdmin* you probably have to increase `upload_max_filesize` to get it imported. Importing by  *SSH* is much more prefered!
 
-Download and import the [CDE](https://gist.github.com/exodus4d/a31d5d283f77e8a229e2)
+The SQL dump is now part of this repository: [download](https://raw.githubusercontent.com/exodus4d/pathfinder/master/pathfinder.sql)
 
 ```bash
-wget https://gist.github.com/exodus4d/a31d5d283f77e8a229e2/raw/7aad4098887e872a02719aae622e26dc4e54c0b0/pathfinder.sql
+wget https://raw.githubusercontent.com/exodus4d/pathfinder/master/pathfinder.sql
 mysql -u root -p pathfinder_clean < pathfinder.sql // This will create a *pathfinder_clean* database and import the .sql file. Replace _root_ with your mysql user.
 ```
 
