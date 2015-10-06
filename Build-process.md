@@ -14,7 +14,7 @@ There are two main *Gulp tasks* that should help you.
 
 > If you are **not** planning to change the codebase, you don´t have to do the following steps!
 
-**1. Install [Node.js](https://nodejs.org)(> v.4.0.1) with [npm](https://www.npmjs.com/)**
+**1. Install [Node.js](https://nodejs.org) (>= v.4.0.1) with [npm](https://www.npmjs.com/)**
 
 **2. Install all required `node_modules` for *"continuous development"* from `package.json` (e.g.[Gulp](http://gulpjs.com/))**
   ```
