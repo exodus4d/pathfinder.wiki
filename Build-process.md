@@ -16,15 +16,11 @@ There are two main *Gulp tasks* that should help you.
 
 **1. Install [Node.js](https://nodejs.org)(> v.4.0.1) with [npm](https://www.npmjs.com/)**
 
-**2. [Copy/Fork](https://help.github.com/articles/fork-a-repo/) this Repo**
-  ```
-  $ git clone https://github.com/exodus4d/pathfinder.git
-  ```
-**3. Install all required `node_modules` for *"continuous development"* from `package.json` (e.g.[Gulp](http://gulpjs.com/))**
+**2. Install all required `node_modules` for *"continuous development"* from `package.json` (e.g.[Gulp](http://gulpjs.com/))**
   ```
   $ npm install
   ```
-**4. Run *Gulp* task `default` with your version `tag` as param. It will do:**
+**3. Run *Gulp* task `default` with your version `tag` as param. It will do:**
  - clean `dist` folder (./public/js/x.x.x)
  - init file watcher for \*.js changes
  - running [jsHint](http://jshint.com/docs/) on file change
