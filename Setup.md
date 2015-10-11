@@ -1,6 +1,8 @@
 #### .htaccess
 The *.htaccess* file in the root dir is required, to get the *PHP* framework working currectly. If you dont want to use SSL (HTTPS) you should edit some of the rules in here.
 
+***
+
 #### Backend (PHP)
 
 *PATHFINDER* is pretty easy to configure! If you are not planning "getting your hands dirty" with programming stuff,
@@ -19,6 +21,8 @@ The pathfinder.ini file is the most important here. It uses a namespaced `[heade
 * `DB_DNS` Is a DSN format connection URI. You set your database engine type, host, and port here. You can set other options in this DSN, but make sure that you do not set any options that corrospond to the DB_* settings directly below this one.
 * `DB_CCP_DNS` This is the same as the mainDB connection defined above it, but this db connection maps to a hosted copy of the Eve SDE
 * `SMTP_*` These are used to send out emails, you will need an SMTP server login to make this work.
+
+***
 
 #### Frontend (JS)
 There is **no** need to change any javascript configuration, except *Signature names* that can be changed/added
