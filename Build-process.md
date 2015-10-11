@@ -6,7 +6,9 @@ There are many goals that will be achieved with automated builds:
 - `Source maps` are generated automatically for each build \.js file
 - *SCSS* code is transfered into *CSS* code and will be minified as well
 
-## Development Environment
+***
+
+#### Development Environment
 *PATHFINDER* comes along with a simple, [*Gulp*](http://gulpjs.com/) based, build process.
 There are two main *Gulp tasks* that should help you.
 - `default` task is designed for *"continuous development"* scenario
@@ -30,7 +32,9 @@ There are two main *Gulp tasks* that should help you.
   $ gulp default --tag v0.0.10
   ```
 
-## Production Environment
+***
+
+#### Production Environment
 **1. Install all required dependencies (check "Development Environment" steps )**
 
 **2. Run *Gulp* task `production` with your version `tag` as param. It will do:**
@@ -50,7 +54,9 @@ $ gulp production --tag v0.0.10
 As a result, you should have all generated \*.js files ready for deployment in the `dist` folder.
 The unique version `tag` in this path should ensure that `cache busting` is working correct.
 
-## CSS generation
+***
+
+#### CSS generation
 If you are planning to change/edit any *CSS* styles, you need to install [Compass](http://compass-style.org/),
 in order to build the single \*.css file out of the **raw** \*.scss source files.
 
