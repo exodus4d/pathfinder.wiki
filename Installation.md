@@ -17,6 +17,8 @@ Navigate to your desired install location and `git clone` the repo:
 git clone https://github.com/exodus4d/pathfinder.git
 ```
 
+***
+
 #### Bootstrapping the Main DB - Clean Data Export [CDE]
 
 If using *PHPMyAdmin* you probably have to increase `upload_max_filesize` to get it imported. Importing by  *SSH* is much more prefered!
@@ -54,6 +56,8 @@ mysql -u root -p __DATABASE_NAME__ < db_file.sql // Upload the sql file. It migh
 ```
 
 > You might need to rename theses tables in phpmyadmin (to change them to lowercase), because when you import them, they'll import as invTypes, mapConstellations etc~ (Notice the capital letters).
+
+***
 
 #### Configuring Nginx/Apache
 
