@@ -19,3 +19,9 @@ echo "<pre>"; print_r($out);
  - ... or use [*CURL*](http://php.net/manual/en/book.curl.php) for this ;)
 
 > If the cron page  (`/cron`) times out, its usually OK. The Data will be continue to import in the background (async).
+
+***
+
+##### Alternative configuration (3rd party)
+
+If you don´t have the option to configure Cronjobs for your webspace (e.g. shared hoster/server), you can use a "3rd party" Cronjob service for this. There are a lot services available e.g. [*easycron.com*](https://www.easycron.com/).
