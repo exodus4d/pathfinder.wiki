@@ -53,7 +53,7 @@ mysql -u root -p __DATABASE_NAME__ < db_file.sql // Upload the sql file. It migh
 
 ***
 
-> You don´t have to import *all* tables into your DB! *PATHFINDER* requires only the following:
+You don´t have to import *all* tables into your DB! *PATHFINDER* requires only the following:
 
 ```
 - invtypes
