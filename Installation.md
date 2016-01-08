@@ -1,12 +1,10 @@
 
-#### Pregame
-
+#### Getting Started (step 1)
 Make sure your server *environment* fulfils all [Requirements](Requirements). I assume that you have *FTP* or *SSH* access to your server/webspace and you can see a dummy *index.html*. Server configuration help is not included...
 
 ***
 
-#### Main Install
-
+#### Main Install (step 2)
 ##### Option 1
 Navigate to your desired install location and `git clone` the repo: 
 
@@ -20,10 +18,18 @@ git clone https://github.com/exodus4d/pathfinder.git
 
 ***
 
-#### Set permissions
-
+#### Set permissions (step 3)
 It is **absolutely necessary** to add the folders `/logs` and `/tmp/cache` on the server (even if both are empty)! They are used for logging and temporary caching. These folders need `write` permission. Set them to **`0766`**. 
 If write permission is not set correctly, you will get a `HTTP ERROR - 5xx`!
+
+***
+
+#### Server settings (step 4)
+Depending on your web server, there is some additional configuration work to to, before we can start setting up the database. Make your choice and continue with these:
+
+- Config: [*Apache*](Apache)
+- Config: [*Nginx*](Nginx)
+
 
 ***
 
