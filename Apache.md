@@ -9,10 +9,17 @@ The `.htaccess` file (which is part or this Repository) should be located in you
 ###### IMPORTANT:
 > There are **two** predefined configuration files available (`.htaccess` and `.htaccess_HTTP`). The **default** configuration file (`.htaccess`) is optimized for *HTTPS*! If you have to stuck with *HTTP*, **delete** .htaccess and **rename** `.htaccess_HTTP` to `.htaccess`.
 
-##### Option 1: *HTTPS over SSL* ([info](https://en.wikipedia.org/wiki/HTTPS))
-If you are using a **secure** *HTTPS* connection (like me), you probably don´t have to change anything :).
+Both files should be self explaining and well documented. There are some rare cases when you have to change something manually (e.g. if `.htaccess` is not in `DocumentRoot`). 
 
-##### Option 2: *HTTP* ([info](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol))
-If not, you will probably have to change some of the *rewrite* rules:
+Here is a short explanation what the `.htaccess` does:
 
-WIP....
+##### Both versions (*HTTP* and *HTTPS*)
+- Rewrite **non** `www.` requests to force and add `www.` (`http://[YOUR_DOMAIN]` is redirected to `http://www.[YOUR_DOMAIN]`)
+- **No** rewriting for `localhost` and `ip` requests (e.g. `http://localhost/` or `http://127.0.0.1` - for development)
+- Protect config/temp files (e.g. `*.ini`)
+- Set some required *PHP* default variables
+- Enable/Disable *PHP* error logging and set path `logs/php_errors.log`
+- Set "*HTTP Cache Expire Headers*" for static files (e.g. images, css, fonts, templates,...)
+
+##### *HTTPS* over *SSL* ([info](https://en.wikipedia.org/wiki/HTTPS))
+- Rewrite `http://` requests to `https://` => (`http://[YOUR_DOMAIN]` is redirected to `https://www.[YOUR_DOMAIN]`)
