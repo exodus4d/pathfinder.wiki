@@ -10,7 +10,9 @@
 ***
 
 #### Server configuration (step 6)
-The following example configuration is used in my "Production" environment. If you need a configuration for "Local" testing/developing please contact me ;). I run *PATHFINDER* in a [*Virtual-Host*](https://en.wikipedia.org/wiki/Virtual_hosting) configuration setup, based on "[hp5b](https://github.com/h5bp/server-configs-nginx)´s example config, on *Nginx* **v1.9.9** *(Released 2015-12-09)* and *PHP* **v7.0.1** *(Released 2015-12-17).
+The following example configuration is used in my "Production" environment. If you need a configuration for "Local" testing/developing please contact me ;). 
+
+I run *PATHFINDER* in a [*Virtual-Host*](https://en.wikipedia.org/wiki/Virtual_hosting) setup, based on "[hp5b](https://github.com/h5bp/server-configs-nginx)"´s example conf files, on *Nginx* **v1.9.9** *(Released 2015-12-09)* and *PHP* **v7.0.1** *(Released 2015-12-17)* over *[HTTP/2](https://en.wikipedia.org/wiki/HTTP/2)*.
 
 **Important: Some configuration options/values may vary between versions! Do not blind copy&paste my configuration, some options/values depend on your server hardware!**
 
