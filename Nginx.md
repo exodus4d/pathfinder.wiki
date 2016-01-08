@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/JLSiv5O.png)
 
-> Good coice! *Nginx* is prefered! :)
+> Good choice! *Nginx* is prefered! :)
 
 #### Remove .htaccess files (step 5 optional)
 *Nginx* does [not support](https://www.nginx.com/resources/wiki/start/topics/examples/likeapache-htaccess/) `.htaccess` files. -> remove them!
