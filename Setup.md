@@ -1,8 +1,3 @@
-#### .htaccess
-The *.htaccess* file in the root dir is required, to get the *PHP* framework working currectly. If you dont want to use SSL (HTTPS) you should edit some of the rules in here.
-
-***
-
 #### Backend (PHP)
 
 *PATHFINDER* is pretty easy to configure! If you are not planning "getting your hands dirty" with programming stuff,
