@@ -1,27 +1,22 @@
 
 #### Pregame
-Make sure your server *envirinment* fulfils all [Requirements](Requirements). Here is a shortcut for **Debian/Ubuntu/Nginx** (Configuration help is not included).
-```bash
-sudo apt-get install -y php5 php5-gd ruby ruby-dev mysql-server nginx && sudo gem install compass
-```
-If you are using **Apache**, just type that instead. (_So you don't install Nginx when you don't need it_)
-```bash
-sudo apt-get install -y php5 php5-gd ruby ruby-dev mysql-server && sudo gem install compass
-```
 
-#### Configuring Nginx/Apache
-
-There are hundreds of guides on how to configure apache/nginx to serve PHP sites. Use Google if you need help with this.
+Make sure your server *environment* fulfils all [Requirements](Requirements). I assume that you have *FTP* or *SSH* access to your server/webspace and you can see a dummy *index.html*. Server configuration help is not included...
 
 ***
 
 #### Main Install
 
+##### Option 1
 Navigate to your desired install location and `git clone` the repo: 
 
 ```bash
 git clone https://github.com/exodus4d/pathfinder.git
 ```
+
+##### Option 2
+- [Download](https://github.com/exodus4d/pathfinder/archive/master.zip) the latest version of *PATHFINDER*.
+- `Un-zip` everything and push it to your webspace (e.g. use a *FTP* [client](https://filezilla-project.org/))
 
 ***
 
