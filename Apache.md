@@ -9,7 +9,7 @@ The `.htaccess` file (which is part or this Repository) should be located in you
 ###### IMPORTANT:
 > There are **two** predefined configuration files available (`.htaccess` and `.htaccess_HTTP`). The **default** configuration file (`.htaccess`) is optimized for *HTTPS*! If you have to stuck with *HTTP*, **delete** .htaccess and **rename** `.htaccess_HTTP` to `.htaccess`.
 
-Both files should be self explaining and well documented. There are some rare cases when you have to change something manually (e.g. if `.htaccess` is not in `DocumentRoot`). 
+Both files should be self explaining and well documented. There are [some](http://fatfreeframework.com/routing-engine#sample-apache-configuration) rare cases when you have to change something manually (e.g. if `.htaccess` is not in `DocumentRoot`). 
 
 Here is a short explanation what the `.htaccess` does:
 
