@@ -1,6 +1,8 @@
 - [Home](Home)
 - [Requirements](Requirements)
 - [Installation](Installation)
+ - [Apache](Apache)
+ - [Nginx](Nginx)
 - [Setup](Setup)
  - [Cronjob](Cronjob)
  - [Invite System](Invite System)
