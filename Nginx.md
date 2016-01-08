@@ -30,9 +30,21 @@ In detail:
 
 ###### Server config (my [pathfinder.conf](https://gist.github.com/exodus4d/791f2742e6b2ee5ef481))
 In detail:
+- Rewrite *non* `www.` to `www.`
+- Rewrite `http://` to `https://`
+- Enable *[HTTP/2](https://en.wikipedia.org/wiki/HTTP/2)* protocol
+- Listen to `https://www.pathfinder-w.space`
+- Set `ssl` options for certificates
+- Include basic `ssl.conf`
+- Set `access_log` and `error_log` options
+- Dispatch all requests to `index.php`
+- Set *PHP* `fastcgi` options
+- Include basic `fastcgi_params`
+- Include *hp5b* `basic.conf`
 
+> Hint: Don´t forget to restart your server after config change.
 
-
+**If you can see the "Landingpage" with the "Login"-form on `https:/www.[YOUR_DOMAIN]`. You are done! :)**
 
 
 
