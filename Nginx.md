@@ -15,7 +15,6 @@ The following example configuration is used in my "Production" environment. If y
 **Important: Some configuration options/values may vary between versions! Do not blind copy&paste my configuration, some options/values depend on your server hardware!**
 
 ###### HTTP config (my [nginx.conf](https://gist.github.com/exodus4d/c57064ac55e64b831a31))
-
 In detail:
 - Set server user to `nginx`
 - Set `worker` options (depends on your hardware)
@@ -28,4 +27,12 @@ In detail:
 - Set `gzip` options
 - Optimize `TCP` settings for *Single Page Apps*
 - Include main server configs (e.g. `sites_enabled/pathfinder.conf`, see below)
+
+###### Server config (my pathfinder.conf)
+In detail:
+
+
+
+
+
 
