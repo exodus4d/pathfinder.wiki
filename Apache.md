@@ -1,6 +1,6 @@
 ![](http://i.imgur.com/WlYbTck.png)
 
-Hint: If you have the chance to use [*Nginx*](http://nginx.org/) as webserver, please do it! (Better performance,... )
+> Hint: If you have the chance to use [*Nginx*](http://nginx.org/) as webserver, please do it! (Better performance,... )
 
 #### .htaccess configuration (step 5)
 
