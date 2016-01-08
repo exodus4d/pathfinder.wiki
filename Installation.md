@@ -1,6 +1,6 @@
 
 #### Getting Started (step 1)
-Make sure your server *environment* fulfils all [Requirements](Requirements). I assume that you have *FTP* or *SSH* access to your server/webspace and you can see a dummy *index.html*. Server configuration help is not included...
+Make sure your server *environment* fulfils all [Requirements](Requirements). I assume that you have *[FTP](https://en.wikipedia.org/wiki/File_Transfer_Protocol)* or *[SSH](https://en.wikipedia.org/wiki/Secure_Shell)* access to your server/webspace and you can see a "dummy" *index.html*.
 
 ***
 
