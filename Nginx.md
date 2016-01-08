@@ -28,7 +28,7 @@ In detail:
 - Optimize `TCP` settings for *Single Page Apps*
 - Include main server configs (e.g. `sites_enabled/pathfinder.conf`, see below)
 
-###### Server config (my pathfinder.conf)
+###### Server config (my [pathfinder.conf](https://gist.github.com/exodus4d/791f2742e6b2ee5ef481))
 In detail:
 
 
