@@ -20,6 +20,13 @@ git clone https://github.com/exodus4d/pathfinder.git
 
 ***
 
+#### Set permissions
+
+It is **absolutely necessary** to add the folders `/logs` and `/tmp/cache` on the server (even if both are empty)! They are used for logging and temporary caching. These folders need `write` permission. Set them to **`0766`**. 
+If write permission is not set correctly, you will get a `HTTP ERROR - 5xx`!
+
+***
+
 #### Bootstrapping the Main DB - Clean Data Export [CDE]
 
 If using *PHPMyAdmin* you probably have to increase `upload_max_filesize` to get it imported. Importing by  *SSH* is much more prefered!
