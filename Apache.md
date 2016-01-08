@@ -11,6 +11,10 @@ The `.htaccess` file (which is part or this Repository) should be located in you
 
 Both files should be self explaining and well documented. There are [some](http://fatfreeframework.com/routing-engine#sample-apache-configuration) rare cases when you have to change something manually (e.g. if `.htaccess` is not in `DocumentRoot`). 
 
+**If you can see the "Landingpage" with the "Login"-form. You are done! :)**
+
+***
+
 Here is a short explanation what the `.htaccess` does:
 
 ##### Both versions (*HTTP* and *HTTPS*)
