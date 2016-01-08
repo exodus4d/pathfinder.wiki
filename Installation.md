@@ -27,9 +27,8 @@ If write permission is not set correctly, you will get a `HTTP ERROR - 5xx`!
 #### Server settings (step 4)
 Depending on your web server, there is some additional configuration work to to, before we can start setting up the database. Make your choice and continue with these:
 
-- Config: [*Apache*](Apache)
 - Config: [*Nginx*](Nginx)
-
+- Config: [*Apache*](Apache)
 
 ***
 
