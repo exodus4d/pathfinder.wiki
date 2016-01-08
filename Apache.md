@@ -2,7 +2,7 @@
 
 Hint: If you have the chance to use [*Nginx*](http://nginx.org/) as webserver, please do it! (Better performance,... )
 
-#### .htaccess configuration
+#### .htaccess configuration (step 5)
 
 The `.htaccess` file (which is part or this Repository) should be located in your `DocumentRoot` (e.g. `/var/www/pathfinder/.htaccess`). This file is **required** by *Apache*! It is used for *rewriting* and *caching* rules.
 
