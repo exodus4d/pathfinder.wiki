@@ -1,7 +1,7 @@
 You currently need the following to install pathfinder correctly:
 
 #### APACHE Webserver 
-- PHP 5.4 or higher
+- PHP 5.6 or higher
 - PCRE 8.02 or higher (usually shipped with PHP package, but needs to be additionally updated on CentOS or Red Hat systems)
 - mod_rewrite and mod_headers enabled
 - GD libary (for Image plugin)
