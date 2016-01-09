@@ -4,6 +4,7 @@
  - [Nginx](Nginx)
  - [Apache](Apache)
 - [Setup](Setup)
+ - [Database](Database)
  - [Cronjob](Cronjob)
  - [Invite System](Invite System)
 - [Build process](Build process)
