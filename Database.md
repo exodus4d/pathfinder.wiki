@@ -10,6 +10,8 @@ The *Setup Dashboard* is enabled by default and will help you setting up **and**
 
 - You can´t break anything in here! :) There are just "create" and "update" functions available. There is **no** delete/drop function implemented! You can run the Setup process at any time you want, even multiple times. It will just check for updates. If everything is fine, the setup process will not delete or rebuild anything!
 
+***
+
 ##### 1. Setup *Main* Database (`pathfinder`)
 Scroll down to the *Database* section. You should see something like this:
 
@@ -34,3 +36,30 @@ To add/update all keys, click the **"Fix columns/keys"** button. This will creat
 ![](http://i.imgur.com/hNyGbDB.png)
 
 That´s it! You are done with the first Database.
+
+***
+
+##### 2. Setup (*CCP*) Static Data Export [SDE]
+
+You also need to import the Eve SDE into the database specified in the DB_CCP_* settings. 
+This can **not** automatically be done by the Dashboard. You should do it manually like this:
+```bash
+wget https://www.fuzzwork.co.uk/dump/mysql-latest.tar.bz2
+tar xf mysql-latest.tar.bz2
+cd vanguard-[..] // go to the extracted folder
+mysql -u root -p -e "create database vanguard"; // Create the SDE database.
+mysql -u root -p __DATABASE_NAME__ < db_file.sql // Upload the sql file. It might be named like "mysql56-vanguard-[...].sql", Also replace "root" with your mysql user.
+```
+
+You don´t have to import *all* tables into your DB! *PATHFINDER* requires only the following:
+
+```
+- invTypes
+- mapConstellations
+- mapDenormalize
+- mapLocationWormholeClasses
+- mapRegions
+- mapSolarsystems
+```
+
+When you are done, reload the Dashboard again and check if *both* databases are *green*! - Connection is established, all Tables exist and all the indexes/unique keys/columns/column types and foreign-key-constraints exists...
