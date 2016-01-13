@@ -2,7 +2,13 @@ Once the [installation](Installation) is finished and you are able to see the *L
 
 #### Setup Dashboard
 
+> When you are updating your existing DB, make sure there is a backup made before!
+
 The *Setup Dashboard* is enabled by default and will help you setting up **and** update your databases. Open the dashboard in your browser `www.[YOUR_DOMAIN]/setup`.
+
+##### !Important Hint!
+
+- You can´t break anything in here! :) There are just "create" and "update" functions available. There is **no** delete/drop function implemented! You can run the Setup process at any time you want, even multiple times. It will just check for updates. If everything is fine, the setup process will not delete or rebuild anything!
 
 ##### 1. Setup *Main* Database (`pathfinder`)
 Scroll down to the *Database* section. You should see something like this:
@@ -20,4 +26,11 @@ Now we will create all the necessary tables and columns. All tables are created 
 
 ![](http://i.imgur.com/orZn2wK.png)
 
-All tables and columns should be created (check the green "Hook")
+All tables and columns should be created (check the green "Hook")! 
+The **"battery"** icon gives you some information whether a table is empty or not. Some tables are auto-filled with some static data. Some of the tables still have a orange "exclamation mark". That´s fine for now! When you check the table details, you will see that `foreign key constraints`are not generated. We must be sure, that all tables are created **first** before adding/updating those keys.
+
+To add/update all keys, click the **"Fix columns/keys"** button. This will create all the necessary keys for you. Do **not** add the keys manually. Pathfinder will check the naming of those keys. (You can see all the queries for key generation in the list). Page refreshes again, and should like this:
+
+![](http://i.imgur.com/hNyGbDB.png)
+
+That´s it! You are done with the first Database.
