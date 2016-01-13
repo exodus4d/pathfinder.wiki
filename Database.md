@@ -1,18 +1,4 @@
-Once the [installation](Installation) is finished and you are able to see the *Login*-Form, you can continue with bootstrapping the databases. *PATHFINDER* requires **two** databases to work. The **main** database and the **Static Data Export** from *CCP*.
-
-#### Setup Dashboard
-
-> When you are updating your existing DB, make sure there is a backup made before!
-
-The *Setup Dashboard* is enabled by default and will help you setting up **and** update your databases. Open the dashboard in your browser `www.[YOUR_DOMAIN]/setup`.
-
-##### !Important Hint!
-
-- You can´t break anything in here! :) There are just "create" and "update" functions available. There is **no** delete/drop function implemented! You can run the Setup process at any time you want, even multiple times. It will just check for updates. If everything is fine, the setup process will not delete or rebuild anything!
-
-***
-
-##### 1. Setup *Main* Database (`pathfinder`)
+#### 1. Setup *Main* Database (`pathfinder`)
 Scroll down to the *Database* section. You should see something like this:
 
 ![](http://i.imgur.com/43Gvibo.png)
@@ -39,7 +25,7 @@ That´s it! You are done with the first Database.
 
 ***
 
-##### 2. Setup (*CCP*) Static Data Export [SDE]
+#### 2. Setup (*CCP*) Static Data Export [SDE]
 
 You also need to import the Eve SDE into the database specified in the DB_CCP_* settings. 
 This can **not** automatically be done by the Dashboard. You should do it manually like this:
