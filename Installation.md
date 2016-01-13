@@ -32,19 +32,6 @@ Depending on your web server, there is some additional configuration work to to,
 
 ***
 
-#### Bootstrapping the Main DB - Clean Data Export [CDE]
-
-If using *PHPMyAdmin* you probably have to increase `upload_max_filesize` to get it imported. Importing by  *SSH* is much more prefered!
-
-The SQL dump is now part of this repository: [download](https://raw.githubusercontent.com/exodus4d/pathfinder/master/pathfinder.sql)
-
-```bash
-wget https://raw.githubusercontent.com/exodus4d/pathfinder/master/pathfinder.sql
-mysql -u root -p pathfinder_clean < pathfinder.sql // This will create a *pathfinder_clean* database and import the .sql file. Replace _root_ with your mysql user.
-```
-
-> Make sure, that all column `indexes` and foreign `key constraints` have been imported correct!
-Otherwise you will get DB errors and the cache engine can not track all tables (Models), which may result in bad performance!
 
 #### Bootstrapping the (*CCP*) Static Data Export [SDE]
 
