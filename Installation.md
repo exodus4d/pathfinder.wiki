@@ -61,26 +61,7 @@ The pathfinder.ini and environment.ini files is the most important here. It uses
 
 ***
 
-#### Bootstrapping the (*CCP*) Static Data Export [SDE]
+#### Database setup (step 6)
 
-You also need to import the Eve SDE into the database specified in the DB_CCP_* settings. You can do this like the following:
-```bash
-wget https://www.fuzzwork.co.uk/dump/mysql-latest.tar.bz2
-tar xf mysql-latest.tar.bz2
-cd vanguard-[..] // go to the extracted folder
-mysql -u root -p -e "create database vanguard"; // Create the SDE database.
-mysql -u root -p __DATABASE_NAME__ < db_file.sql // Upload the sql file. It might be named like "mysql56-vanguard-[...].sql", Also replace "root" with your mysql user.
-```
+Check the [*Setup/Database*](Database) page.
 
-***
-
-You don´t have to import *all* tables into your DB! *PATHFINDER* requires only the following:
-
-```
-- invTypes
-- mapConstellations
-- mapDenormalize
-- mapLocationWormholeClasses
-- mapRegions
-- mapSolarsystems
-```
