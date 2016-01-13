@@ -1,21 +1,3 @@
-#### Backend (PHP)
-
-*PATHFINDER* is pretty easy to configure! If you are not planning "getting your hands dirty" with programming stuff,
-you don´t have to change a lot. All configuration files can be found here:
-- [config.ini](https://github.com/exodus4d/pathfinder/blob/master/app/config.ini) Main config **(DO NOT CHANGE)**
-- [pathfinder.ini](https://github.com/exodus4d/pathfinder/blob/master/app/pathfinder.ini) Pathfinder config
-- [cron.ini](https://github.com/exodus4d/pathfinder/blob/master/app/cron.ini) Cronjob config
-- [routes.ini](https://github.com/exodus4d/pathfinder/blob/master/app/routes.ini) Routes config **(DO NOT CHANGE)**
-
-> The default configuration should be fine in most cases. Edit all values with caution!
-
-The pathfinder.ini file is the most important here. It uses a namespaced `[header]` syntax to define setting blocks and structure. Here are some config options of note:
-
-* `BASE` is the full filesystem path to the application root on your server
-* `URL` Is the URL to your app, without a trailing slash.
-* `DB_DNS` Is a DSN format connection URI. You set your database engine type, host, and port here. You can set other options in this DSN, but make sure that you do not set any options that corrospond to the DB_* settings directly below this one.
-* `DB_CCP_DNS` This is the same as the mainDB connection defined above it, but this db connection maps to a hosted copy of the Eve SDE
-* `SMTP_*` These are used to send out emails, you will need an SMTP server login to make this work.
 
 ***
 
