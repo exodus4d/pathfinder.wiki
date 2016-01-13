@@ -34,7 +34,32 @@ Depending on your web server, there is some additional configuration work to do.
 
 #### Configuration (*.ini) files (step 5)
 
-test
+*PATHFINDER* is pretty easy to configure! If you are not planning "getting your hands dirty" with programming stuff,
+you don´t have to change a lot. All configuration files can be found here:
+- [config.ini](https://github.com/exodus4d/pathfinder/blob/master/app/config.ini) Framework config **(DO NOT CHANGE)**
+- [environment.ini](https://github.com/exodus4d/pathfinder/blob/master/app/environment.ini) Database/SMTP config **(please update!)**
+- [pathfinder.ini](https://github.com/exodus4d/pathfinder/blob/master/app/pathfinder.ini) Pathfinder config
+- [cron.ini](https://github.com/exodus4d/pathfinder/blob/master/app/cron.ini) Cronjob config
+- [requirements.ini](https://github.com/exodus4d/pathfinder/blob/master/app/requirements.ini) Requirements **(DO NOT CHANGE)**
+- [routes.ini](https://github.com/exodus4d/pathfinder/blob/master/app/routes.ini) Routes config **(DO NOT CHANGE)**
+
+> The default configuration should be fine in most cases. Edit all values with caution!
+
+The pathfinder.ini and environment.ini files is the most important here. It uses a namespaced `[header]` syntax to define setting blocks and structure. Here are some config options of note:
+
+###### pathfinder.ini
+
+* `BASE` is the full filesystem path to the application root on your server
+* `URL` Is the URL to your app (without a trailing slash).
+
+###### environment.ini
+
+* `SERVER` Change the default value from `DEVELOP`to `PRODUCTION` on your server
+* `DEBUG` Set the level of debugging (1,2 or 3) (check `/logs` for a more detail backtrace information) 
+* `DB_DNS`, `DB_NAME`, `DB_USER`, `DB_PASS` This sets your DB connection information 
+* `SMTP_*` These are used to send out emails, you will need an SMTP server login to make this work. (not required)
+
+***
 
 #### Bootstrapping the (*CCP*) Static Data Export [SDE]
 
