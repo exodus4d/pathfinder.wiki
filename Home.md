@@ -4,3 +4,9 @@ This wiki contains additional install and development information. For all code-
 
 
 If you have additional information that could be relevant for other developers, please contact me - I will add them! ;)
+
+***
+
+#### Installation Tips
+
+- **Ubuntu v14.04** - Quick instalaltion [guide](https://github.com/exodus4d/pathfinder/issues/97#issue-133052277). Thanks to "[maraaaa](https://github.com/maraaaa)"!
