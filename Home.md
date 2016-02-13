@@ -9,4 +9,4 @@ If you have additional information that could be relevant for other developers, 
 
 #### Installation Tips
 
-- **Ubuntu v14.04** - Quick instalaltion [guide](https://github.com/exodus4d/pathfinder/issues/97#issue-133052277). Thanks to "[maraaaa](https://github.com/maraaaa)"!
+- **Ubuntu v14.04** - Quick installation [guide](https://github.com/exodus4d/pathfinder/issues/97#issue-133052277). Thanks to "[maraaaa](https://github.com/maraaaa)"!
