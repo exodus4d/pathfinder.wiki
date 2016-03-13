@@ -12,8 +12,10 @@ Navigate to your desired install location and `git clone` the repo:
 git clone https://github.com/exodus4d/pathfinder.git
 ```
 
+> Make sure that "**master**" branch is selected!
+
 ##### Option 2
-- [Download](https://github.com/exodus4d/pathfinder/archive/master.zip) the latest version of *PATHFINDER*.
+- [Download](https://github.com/exodus4d/pathfinder/releases) the latest release of *PATHFINDER*.
 - `Un-zip` everything and push it to your webspace (e.g. use a *FTP* [client](https://filezilla-project.org/))
 
 ***
