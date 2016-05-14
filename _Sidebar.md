@@ -3,6 +3,7 @@
 - [Installation](Installation)
  - [Nginx](Nginx)
  - [Apache](Apache)
+ - [Help](help)
 - [Setup](Setup)
  - [Database](Database)
  - [Cronjob](Cronjob)
