@@ -25,7 +25,13 @@ That´s it! You are done with the first Database.
 
 ***
 
-#### 2. Setup (*CCP*) Static Data Export [SDE]
+#### 2. Import static data (Required for "route search" module!)*
+
+Some static data, which is required for the "route search" module, has to be imported manually. This SQL dump is part of the repository `export/sql/pathfinder.sql`.
+
+***
+
+#### 3. Setup (*CCP*) Static Data Export [SDE]
 
 Furthermore, import the *EVE-ONLINE* SDE into a **separate** database. Set/update DB credentials for this new created DB in `environment.ini`.
 > This step can **not** be done by the dashboard. You have to do this manually
@@ -52,7 +58,7 @@ mysql -u root -p __DATABASE_NAME__ < db_file.sql // Upload the sql file. It migh
 ```
 
 ##### Option B
-Alternatively you could import a minimal version of the official *EVE-ONLINE* SDE. A SQL dump which contain all required table is part of therepository `export/sql/`.
+Alternatively you could import a minimal version of the official *EVE-ONLINE* SDE. A SQL dump which contain all required table is part of the repository `export/sql/`.
 
 ***
 
