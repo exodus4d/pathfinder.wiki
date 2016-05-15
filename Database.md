@@ -27,8 +27,10 @@ That´s it! You are done with the first Database.
 
 #### 2. Setup (*CCP*) Static Data Export [SDE]
 
-You also need to import the Eve SDE into the database specified in the DB_CCP_* settings. 
-This can **not** automatically be done by the Dashboard. You should do it manually like this:
+Furthermore, import the *EVE-ONLINE* SDE into a **separate** database. Set/update DB credentials for this new created DB in `environment.ini`.
+> This step can **not** be done by the dashboard. You have to do this manually
+
+##### Option A
 ```bash
 wget https://www.fuzzwork.co.uk/dump/mysql-latest.tar.bz2
 tar xf mysql-latest.tar.bz2
@@ -37,7 +39,7 @@ mysql -u root -p -e "create database vanguard"; // Create the SDE database.
 mysql -u root -p __DATABASE_NAME__ < db_file.sql // Upload the sql file. It might be named like "mysql56-vanguard-[...].sql", Also replace "root" with your mysql user.
 ```
 
-You don´t have to import *all* tables into your DB! *PATHFINDER* requires only the following:
+> You don´t have to import *all* tables! *PATHFINDER* requires only the following:
 
 ```
 - invTypes
@@ -49,4 +51,9 @@ You don´t have to import *all* tables into your DB! *PATHFINDER* requires only 
 - mapSolarsystems
 ```
 
-When you are done, reload the Dashboard again and check if *both* databases are *green*! - Connection is established, all Tables exist and all the indexes/unique keys/columns/column types and foreign-key-constraints exists...
+##### Option B
+Alternatively you could import a minimal version of the official *EVE-ONLINE* SDE. A SQL dump which contain all required table is part of therepository `export/sql/`.
+
+***
+
+When done, reload the dashboard page and check if *both* databases are *green*! - Connection is established, all Tables exist and all the indexes/unique keys/columns/column types and foreign-key-constraints exist.
