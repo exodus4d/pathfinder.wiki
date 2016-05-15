@@ -45,6 +45,7 @@ You don´t have to import *all* tables into your DB! *PATHFINDER* requires only 
 - mapDenormalize
 - mapLocationWormholeClasses
 - mapRegions
+- mapSolarSystemJumps
 - mapSolarsystems
 ```
 
