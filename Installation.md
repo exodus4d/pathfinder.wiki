@@ -5,7 +5,7 @@ Make sure your server *environment* fulfils all [Requirements](Requirements) fir
 ***
 
 #### Main Install (step 2)
-##### Option 1
+##### Option A
 Navigate to your desired install location and `git clone` the repo: 
 
 ```bash
@@ -14,7 +14,7 @@ git clone https://github.com/exodus4d/pathfinder.git
 
 > Make sure that "**master**" branch is selected!
 
-##### Option 2
+##### Option B
 - [Download](https://github.com/exodus4d/pathfinder/releases) the latest release of *PATHFINDER*.
 - `Un-zip` everything and push it to your webspace (e.g. use a *FTP* [client](https://filezilla-project.org/))
 
