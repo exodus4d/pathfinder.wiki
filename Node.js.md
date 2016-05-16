@@ -20,7 +20,7 @@ There are two predefined *Gulp* tasks that will help you:
 To keep all your node packages *up2date*, you should install this module. We do this installation global (-g) in order to easy access the "check for updates" function from the *SHELL*.
 
   ```
-  npm install -g npm-check-updates
+  $ npm install -g npm-check-updates
   ```
 
 > This will **global** install **npm-check-updates** 
@@ -36,7 +36,7 @@ To keep all your node packages *up2date*, you should install this module. We do 
 
 **4. Check installation**
 
-- `npm list --depth=0` will list all **local** module installations. The output should look something like this:
+- `$ npm list --depth=0` will list all **local** module installations. The output should look something like this:
 
 ```
 G:\webpages\exodus4d\pathfinder>npm list --depth=0
