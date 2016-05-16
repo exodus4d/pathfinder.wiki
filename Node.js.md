@@ -9,7 +9,7 @@ There are two predefined *Gulp* tasks that will help you:
 
 > *Gulp* is *NPM* module, therefore we need to install *Node.js* with *NPM* first.
 
-**1. Install [Node.js](https://nodejs.org) `>=v4.4.4` with [NPM](https://www.npmjs.com)** `>=v2.15.1`
+**1. Install [Node.js](https://nodejs.org) `>=v6.0.1` with [NPM](https://www.npmjs.com)** `>=v3.8.6`
 
 > Hint: The *Windows* installer of *Node.js* will install *NPM* as well. You don´t have to install *NPM* afterwards.
 
