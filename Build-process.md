@@ -1,4 +1,4 @@
-If you are planning change the codebase of your `Fork`, you should know about the `build process`. Javascript and CSS files are build automatically for any new release, even during development process. This helps to keep your development environment as close to your production environment as possible.
+If you are planning to change the codebase of your `Fork`, you should know about the `build process`. Javascript and CSS files are build automatically for any new release, even during development process. This helps to keep your development environment as close to your production environment as possible.
 
 There are many goals that will be achieved with automated builds:
 - All \*.js files are combined to a **single** file, containing all required dependencies. This helps to reduce HTTP requests for any single file.
