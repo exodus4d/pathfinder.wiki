@@ -9,47 +9,52 @@ There are many goals that will be achieved with automated builds:
 ***
 
 #### Development Environment
-*PATHFINDER* comes along with a simple, [*Gulp*](http://gulpjs.com/) based, build process.
-There are two main *Gulp tasks* that should help you.
+*PATHFINDER* comes along with a simple, [*Gulp*](http://gulpjs.com) based, build process.
+There are two predefined *Gulp* tasks that will help you:
 - `default` task is designed for *"continuous development"* scenario
 - `production` task is designed for *"production deployment"* scenario
 
 > If you are **not** planning to change the codebase, you don´t have to do the following steps!
 
-**1. Install [Node.js](https://nodejs.org) (>= v.4.0.1) with [npm](https://www.npmjs.com/)**
+**1. Install [Node.js](https://nodejs.org) `>=v4.4.4` with [npm](https://www.npmjs.com)** `>=v2.15.1`
 
-**2. Install all required `node_modules` for *"continuous development"* from `package.json` (e.g.[Gulp](http://gulpjs.com/))**
+**2. Install all required `node_modules` for from `package.json`**
   ```
   $ npm install
   ```
-**3. Run *Gulp* task `default` with your version `tag` as param. It will do:**
- - clean `dist` folder (./public/js/x.x.x)
- - init file watcher for \*.js changes
- - running [jsHint](http://jshint.com/docs/) on file change
- - copying **raw** *\*.js* files from *./js* to `dist` folder on file change
+**3. Run `default` *Gulp* task with your version `tag` as param.**
 
   ```
   $ gulp default --tag v0.0.10
   ```
+
+This tasks watches for javascript file changes and will...
+ - ... clean `dist` folder (./public/js/x.x.x)
+ - ... init file watcher for \*.js changes
+ - ... run [jsHint](http://jshint.com/docs/) for all changed javascript files
+ - ... copy **raw** javascript files from `/js/*.js` to `/public/js/[VERSION_TAG]/` folder
 
 ***
 
 #### Production Environment
 **1. Install all required dependencies (check "Development Environment" steps )**
 
-**2. Run *Gulp* task `production` with your version `tag` as param. It will do:**
- - clean `dist` folder (./public/js/x.x.x)
- - running [jsHint](http://jshint.com/docs/)
+**2. Run *Gulp* task `production` with your version `tag` as param.**
+
+  ```
+  $ gulp production --tag v0.0.10
+  ```
+
+ It will do:
+ - clean `dist` folder (./public/js/[VERSION_TAG]/)
+ - running [jsHint](http://jshint.com/docs)
  - running [requireJs Optimizer](http://requirejs.org/docs/optimization.html) (see [build.js](https://github.com/exodus4d/pathfinder/blob/master/build.js))
     - minify \*.js files
     - uglyfy \*.js files
     - combine \*.js dependencies
     - generate \.js `source maps`
-    - copying **compressed** *\*.js* to `dist` folder for production deployment
-  
-```
-$ gulp production --tag v0.0.10
-```
+    - copying **compressed** `/js/*.js` to `/public/js/[VERSION_TAG]/` folder for production deployment
+ 
 > The `production` task may take some seconds (30+ seconds)!
 As a result, you should have all generated \*.js files ready for deployment in the `dist` folder.
 The unique version `tag` in this path should ensure that `cache busting` is working correct.
