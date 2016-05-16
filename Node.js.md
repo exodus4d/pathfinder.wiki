@@ -36,6 +36,8 @@ To keep all your node packages *up2date*, you should install this module. We do 
 
 **4. Check installation**
 
+- `$ node -v` should show the current *Node.js* version (e.g. `v6.1.0`)
+- `$ npm -v` should show the current *NPM* version (e.g. `v3.8.6`)
 - `$ npm list --depth=0` will list all **local** module installations. The output should look something like this:
 
 ```
