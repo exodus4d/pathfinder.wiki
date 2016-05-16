@@ -1,4 +1,3 @@
-#### Development build task
 
 *PATHFINDER* comes along with a simple, [*Gulp*](http://gulpjs.com) based, build process.
 There are two predefined *Gulp* tasks that will help you:
