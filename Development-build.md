@@ -1,8 +1,8 @@
 
 *PATHFINDER* comes along with a simple, [*Gulp*](http://gulpjs.com) based, build process.
 There are two predefined *Gulp* tasks that will help you:
-- `default` task is designed for *"continuous development"* scenario
-- `production` task is designed for *"production deployment"* scenario
+- `default` task is designed for *"continuous development"* environment
+- `production` task is designed for *"production deployment"* environment
 
 > If you are **not** planning to change the codebase, you don´t have to do the following steps!
 
