@@ -15,7 +15,7 @@ There are two predefined *Gulp* tasks that will help you:
 
 - [Installing Node.js via package manager](https://nodejs.org/en/download/package-manager/)
 
-**2. OPTIONAL: Install [npm-check-updates](https://www.npmjs.com/package/npm-check-updates)**
+**2. Install [npm-check-updates](https://www.npmjs.com/package/npm-check-updates) [optional]**
 
 To keep all your node packages *up2date*, you should install this module. We do this installation global (-g) in order to easy access the "check for updates" function from the *SHELL*.
 
