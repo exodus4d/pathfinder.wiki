@@ -7,7 +7,9 @@ You have to setup a **single** cronjob for this, that handles **all** other cron
  - Cronjob URL: `[YOUR_DOMAIN]/cron` (e.g. https://www.pathfinder-w.space/cron)
  - Cronjob execution/trigger time: **every minute**
 
-> **Hint:** If the cronjob  (`/cron`) times out, its usually OK. The Data will be continue to import in the background (async).
+> **Hint:** 
+- If the cronjob  (`/cron`) times out, its usually OK. The Data will be continue to import in the background (async).
+- When your cronjob is set up properly, it will take up to 1h until the first data import starts.
 
 ***
 
