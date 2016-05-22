@@ -23,7 +23,13 @@ The **pathfinder.ini** and **environment.ini** are the most important. They use 
  * `DEBUG` - Set the level of debugging (0/1/2 or 3) (This is used for logging [`/logs`] and specifies the backtrace depth) 
  * `DB_DNS`, `DB_NAME`, `DB_USER`, `DB_PASS` - Set your database credentials (`pathfinder` database)
  * `DB_CCP_DNS`, `DB_CCP_NAME`, `DB_CCP_USER`, `DB_CCP_PASS` - Set your databasecredentials (*EVE-ONLINE* SDE database)
- * `SMTP_*` - Set *SMTP* (E-Mail) server settings. (not required)
+ * `SMTP_*` - Set *SMTP* (E-Mail) server settings. [optional]
+ 
+ ###### Set *CREST* credentials. Check out the [CREST](CREST) page.
+ * `CCP_CREST_URL` - Base (root) *CREST* url [[reference](https://eveonline-third-party-documentation.readthedocs.io/en/latest/reference/reference.html)]
+ * `SSO_CCP_URL` - Base (root) *SSO* url
+ * `SSO_CCP_CLIENT_ID` - Client identification hash
+ * `SSO_CCP_SECRET_KEY` - *CREST* verification secret
 
 ***
 
