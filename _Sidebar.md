@@ -4,6 +4,7 @@
   - [Nginx](Nginx)
   - [Apache](Apache)
   - [Help](help)
+- [Configuration](Configuration)
 - [Setup](Setup)
   - [Database](Database)
   - [Cronjob](Cronjob)
