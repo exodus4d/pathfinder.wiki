@@ -2,17 +2,17 @@
 
 > Good choice! *Nginx* is prefered! :)
 
-#### Remove .htaccess files (step 5 optional)
+#### 1. Remove .htaccess files [optional]
 *Nginx* does [not support](https://www.nginx.com/resources/wiki/start/topics/examples/likeapache-htaccess/) `.htaccess` files. -> remove them!
 
 > Hint: One advantage from *Nginx* over *Apache* is, that `.htaccess` don´t have to be parsed on each request. -> This lowers *[TTFB](https://en.wikipedia.org/wiki/Time_To_First_Byte)*.
 
 ***
 
-#### Server configuration (step 6)
+#### 2. Server configuration
 The following example configuration is used in my "Production" environment. If you need a configuration for "Local" testing/developing please contact me ;). 
 
-I run *PATHFINDER* in a [*Virtual-Host*](https://en.wikipedia.org/wiki/Virtual_hosting) setup, based on "[hp5b](https://github.com/h5bp/server-configs-nginx)"´s example conf files, on *Nginx* **v1.9.9** *(Released 2015-12-09)* and *PHP* **v7.0.1** *(Released 2015-12-17)* over *[HTTP/2](https://en.wikipedia.org/wiki/HTTP/2)*.
+I run *PATHFINDER* in a [*Virtual-Host*](https://en.wikipedia.org/wiki/Virtual_hosting) setup, based on "[hp5b](https://github.com/h5bp/server-configs-nginx)"´s example conf files, on *Nginx* **v1.9.15** *(Released 2016-04-19)*, *PHP* **v7.0.6** *(Released 2016-04-29)* over *[HTTP/2](https://en.wikipedia.org/wiki/HTTP/2)*.
 
 **Important: Some configuration options/values may vary between versions! Do not blind copy&paste my configuration, some options/values depend on your server hardware!**
 
