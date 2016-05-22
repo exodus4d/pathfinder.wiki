@@ -1,10 +1,10 @@
 
-#### Getting Started (step 1)
+#### 1. Getting Started
 Make sure your server *environment* fulfils all [Requirements](Requirements) first. I assume that you have *[FTP](https://en.wikipedia.org/wiki/File_Transfer_Protocol)* or *[SSH](https://en.wikipedia.org/wiki/Secure_Shell)* access to your server/webspace and you can see a "dummy" *index.html*.
 
 ***
 
-#### Main Install (step 2)
+#### 2. Main Install
 ##### Option A
 Navigate to your desired install location and `git clone` the repo: 
 
@@ -20,13 +20,13 @@ git clone https://github.com/exodus4d/pathfinder.git
 
 ***
 
-#### Set permissions (step 3)
+#### 3. Set permissions
 It is **absolutely necessary** to add the folders `/logs` and `/tmp/cache` on the server (even if both are empty)! They are used for logging and temporary caching. These folders need `write` permission. Set them to **`0766`**. 
 If write permission is not set correctly, you will get a `HTTP ERROR - 5xx`!
 
 ***
 
-#### Server settings (step 4)
+#### 4. Server settings
 Depending on your web server, there is some additional configuration work to do. Make your choice and continue with these:
 
 - Config: [*Nginx*](Nginx)
