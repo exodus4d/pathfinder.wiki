@@ -5,6 +5,7 @@
   - [Apache](Apache)
   - [Help](help)
 - [Configuration](Configuration)
+  - [CREST](CREST)
 - [Setup](Setup)
   - [Database](Database)
   - [Cronjob](Cronjob)
