@@ -6,7 +6,7 @@ There is a *Setup Dashboard* available, that will help you to create/update the 
 
 #### Setup Dashboard
 
-> When you are updating your existing DB, make sure there is a backup made before!
+**When updating your existing DB, there  is a backup available (just in case,... )**
 
 The *Setup Dashboard* is enabled by default and will help you setting up **and** update your databases. Open the dashboard in your browser `www.[YOUR_DOMAIN]/setup`.
 
