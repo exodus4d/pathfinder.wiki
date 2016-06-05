@@ -22,5 +22,3 @@ The *Setup Dashboard* is enabled by default and will help you setting up **and**
  - Setup/Update your databases.
 - [*Cronjob*](Cronjob) (optional)
  - Setup a *Cronjob* that automatically updates your tables with the current *System-Jump/Kill* information from CCP´s API
-- [*Invite System*](Invite System) (optional)
- - Setup a Invite System, to restrict access for new members
