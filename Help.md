@@ -13,5 +13,7 @@ https://github.com/exodus4d/pathfinder/issues/149#issuecomment-219225299
   - `error.log` - minor and major server errors
   - `crest.log` - General *CREST* warnings/errors (e.g. *CREST* not available, timeout information,...)
 
+***
 
- > **Important:** This log files **don´t** replace the logging done by your webbrowser. Check your *PHP*, *Nginx*, *Apache* error/access log files for additional information.
+**3. Can I use an external *API* for Autharozation?**
+ - Yes you can! But you have to add a few lines of code. You can find a tutorial [here](https://github.com/exodus4d/pathfinder/issues/205).
