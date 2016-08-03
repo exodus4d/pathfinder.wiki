@@ -9,6 +9,7 @@
 - [Setup](Setup)
   - [Database](Database)
   - [Cronjob](Cronjob)
+  - [Security](Security)
 - [Build process](Build process)
   - [Node.js](Node.js)
     - [Development build](Development build)
