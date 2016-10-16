@@ -1,4 +1,5 @@
-![](http://i.imgur.com/WlYbTck.png)
+![](http://i.imgur.com/D4jc3Av.png)
+
 
 > Hint: If you have the chance to use [*Nginx*](http://nginx.org/) as webserver, please do it! ([Better performance](https://www.digitalocean.com/community/tutorials/apache-vs-nginx-practical-considerations),... )
 
