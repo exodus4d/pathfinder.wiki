@@ -1,7 +1,7 @@
 You currently need the following to install pathfinder correctly:
 
 #### *Apache* or *Nginx*
-- *PHP* 5.6 or higher (***PHP* 7.x preferred**)
+- *PHP* 7.x or higher
 - *PCRE* 8.02 or higher (usually shipped with *PHP* package, but needs to be additionally updated on *CentOS* or *Red Hat systems*)
 - mod_rewrite and mod_headers enabled
 - *GD* libary (for Image plugin)
