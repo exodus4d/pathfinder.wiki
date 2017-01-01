@@ -15,13 +15,7 @@ http://fatfreeframework.com/system-requirements
 To get *PATHFINDER* to work, you will need (at least) **two** databases. The first one is the [SDE](https://developers.eveonline.com/resource/static-data-export)
 from *CCP*. The second database is *PATHFINDERS*´s own DB. Make sure, you have the correct DB export for your version!
 
-- mysql: *MySQL* 5.6.x
-- sqlite: *SQLite* 3 and *SQLite* 2
-- pgsql: *PostgreSQL*
-- sqlsrv: *Microsoft SQL Server* / *SQL Azure*
-- mssql, dblib, sybase: FreeTDS / Microsoft SQL Server / Sybase
-- odbc: *ODBC* v3
-- oci: *Oracle*
+- mysql: *MySQL* 5.6.x (***MariaDB* equivalent**)
 
 >Here is a list of links to *DSN* connection details for all currently supported engines in the *SQL* layer:
 http://fatfreeframework.com/sql
