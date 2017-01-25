@@ -40,10 +40,6 @@ If you don´t have *SSH* access for your installation (e.g. shared webhosting) b
 
   ``` php
 exec('wget -qO- /dev/null [YOUR_DOMAIN]/cron &> /dev/null', $out, $result);
-echo "start:";
-echo "Returncode: " .$result ."<br>";
-echo "Ausgabe des Scripts: " ."<br>";
-echo "<pre>"; print_r($out);
   ```
 - Add this file to your Admin cronjob interface and trigger it **every minute**.
 
