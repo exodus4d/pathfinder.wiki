@@ -6,6 +6,7 @@
   - [Help](help)
 - [Configuration](Configuration)
   - [CREST](CREST)
+  - [Cache](Cache)
 - [Setup](Setup)
   - [Database](Database)
   - [Cronjob](Cronjob)
