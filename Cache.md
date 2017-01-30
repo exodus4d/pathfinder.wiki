@@ -5,6 +5,9 @@ For larger installations **or** better performance I recommend a *in memory cach
 
 ***
 
-
+![Redis](http://i.imgur.com/c3ax3vu.png)
 
 #### [Redis](https://redis.io/) setup [optional]
+
+- Install *Redis* server -> https://redis.io/topics/quickstart
+- Setup *Redis* as an **LRU (Least recently used)** cache -> https://redis.io/topics/lru-cache
