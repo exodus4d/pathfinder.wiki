@@ -1,12 +1,12 @@
 You currently need the following to install pathfinder correctly:
 
 #### *Apache* or *Nginx*
-- *PHP* 7.x or higher
-- *PCRE* 8.02 or higher (usually shipped with *PHP* package, but needs to be additionally updated on *CentOS* or *Red Hat systems*)
+- **_PHP_ 7.x** or higher
+- **_PCRE_ 8.02** or higher (usually shipped with *PHP* package, but needs to be additionally updated on *CentOS* or *Red Hat systems*)
 - mod_rewrite and mod_headers enabled
-- *GD* libary (for Image plugin)
-- *cURL*, sockets or stream extension (for Web plugin)
-- *Gzip* compression
+- **_GD_** libary (for Image plugin)
+- **_cURL_**, sockets or stream extension (for Web plugin)
+- **_Gzip_** compression
 
 > *Nginx* and *Lighttpd* configurations are also possible.
 http://fatfreeframework.com/system-requirements
@@ -15,7 +15,7 @@ http://fatfreeframework.com/system-requirements
 To get *PATHFINDER* to work, you will need (at least) **two** databases. The first one is the [SDE](https://developers.eveonline.com/resource/static-data-export)
 from *CCP*. The second database is *PATHFINDERS*´s own DB. Make sure, you have the correct DB export for your version!
 
-- mysql: *MySQL* 5.6.x (***MariaDB* equivalent**)
+- **_MySQL 5.6.x_** (or **_MariaDB_** equivalent**)
 
 >Here is a list of links to *DSN* connection details for all currently supported engines in the *SQL* layer:
 http://fatfreeframework.com/sql
