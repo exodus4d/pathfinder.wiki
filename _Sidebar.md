@@ -6,6 +6,7 @@
   - [Help](help)
 - [Configuration](Configuration)
   - [CREST](CREST)
+  - [SMTP](SMTP)
   - [Cache](Cache)
 - [Setup](Setup)
   - [Database](Database)
