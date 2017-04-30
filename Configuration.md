@@ -25,11 +25,15 @@ The **pathfinder.ini** and **environment.ini** are the most important. They use 
  * `DB_CCP_DNS`, `DB_CCP_NAME`, `DB_CCP_USER`, `DB_CCP_PASS` - Set your databasecredentials (*EVE-ONLINE* SDE database)
  * `SMTP_*` - Set *SMTP* (E-Mail) server settings. [optional]
  
- ###### Set *CREST* credentials. Check out the [CREST](CREST) page.
- * `CCP_CREST_URL` - Base (root) *CREST* url [[reference](https://eveonline-third-party-documentation.readthedocs.io/en/latest/reference/reference.html)]
- * `SSO_CCP_URL` - Base (root) *SSO* url
- * `SSO_CCP_CLIENT_ID` - Client identification hash
- * `SSO_CCP_SECRET_KEY` - *CREST* verification secret
+ ###### Set *SSO* credentials. Check out the [SSO and ESI](SSO_ESI) page.
+ * `CCP_SSO_URL` - Base (root) *SSO* url
+ * `CCP_SSO_CLIENT_ID` - Client identification hash
+ * `CCP_SSO_SECRET_KEY` - *CREST* verification secret
+
+ ###### Set *ESI* configuration. Check out the [ESI](ESI) page. **[NO CHANGES REQUIRED]**
+ * `CCP_ESI_URL` - Base (root) *ESI* url: https://esi.tech.ccp.is (Swagger UI)
+ * `CCP_ESI_DATASOURCE` - `tranquility` or `singularity`
+ * `CCP_ESI_SCOPES` - requested ESI scopes (comma separated)
 
 ***
 
