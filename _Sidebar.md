@@ -5,7 +5,7 @@
   - [Apache](Apache)
   - [Help](help)
 - [Configuration](Configuration)
-  - [SSO/ESI](SSO/ESI)
+  - [SSO and ESI](SSO_ESI)
   - [SMTP](SMTP)
   - [Cache](Cache)
 - [Setup](Setup)
