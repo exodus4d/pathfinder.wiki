@@ -21,7 +21,7 @@ There is no user specific data (e.g. hashed passwords,...) stored in the DB anym
 
 ###### When you are done, it should look like this:
 
-![](http://i.imgur.com/T3a5xD2.png)
+![](http://i.imgur.com/MtLPRX0.png)
 
 ***
 
