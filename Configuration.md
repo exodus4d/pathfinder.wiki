@@ -1,7 +1,7 @@
 *PATHFINDER* is pretty easy to configure! If you are not planning "getting your hands dirty" with programming stuff,
 you don´t have to change a lot. All configuration files can be found here:
 - [config.ini](https://github.com/exodus4d/pathfinder/blob/master/app/config.ini) Framework config **(No changes required)**
-- [environment.ini](https://github.com/exodus4d/pathfinder/blob/master/app/environment.ini) Database/SMTP config
+- [environment.ini](https://github.com/exodus4d/pathfinder/blob/master/app/environment.ini) DB/SSO/ESI/SMTP config
 - [pathfinder.ini](https://github.com/exodus4d/pathfinder/blob/master/app/pathfinder.ini) Pathfinder config
 - [cron.ini](https://github.com/exodus4d/pathfinder/blob/master/app/cron.ini) Cronjob config **(No changes required)**
 - [requirements.ini](https://github.com/exodus4d/pathfinder/blob/master/app/requirements.ini) Requirements **(No changes required)**
