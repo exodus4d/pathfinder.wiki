@@ -5,7 +5,7 @@
   - [Apache](Apache)
   - [Help](help)
 - [Configuration](Configuration)
-  - [CREST](CREST)
+  - [ESI](ESI)
   - [SMTP](SMTP)
   - [Cache](Cache)
 - [Setup](Setup)
