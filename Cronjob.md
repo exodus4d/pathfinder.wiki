@@ -1,7 +1,6 @@
-*PATHFINDER* requires some data (e.g. system jumps/kills) from *CCP*´s [XML APIv2](http://wiki.eve-id.net/APIv2_Page_Index).
-This data should automatically be imported by a **[cronjob](https://en.wikipedia.org/wiki/Cron).**. 
+*PATHFINDER* requires some static data (e.g. system jumps/kills). This data should automatically be imported by a **[cronjob](https://en.wikipedia.org/wiki/Cron).**. 
 
-You have to set up this cronjob in order to get the data, and run some DB-cleaning tasks. The setup is pretty easy but requires *SSH* access to your server. If you are not familiar with **crontab** on Unix systems, please read this [guide](https://www.digitalocean.com/community/tutorials/how-to-use-cron-to-automate-tasks-on-a-vps).
+You have to set up a cronjob in order to import some data, and run some DB-cleaning tasks. The setup is pretty easy and requires *SSH* access to your server. If you are not familiar with **crontab** on Unix systems, please read this [guide](https://www.digitalocean.com/community/tutorials/how-to-use-cron-to-automate-tasks-on-a-vps).
 
 You have to setup a **single** cronjob for this, that handles **all** other cronjobs (like a "*dispatcher*").
  - Cronjob URL: `[YOUR_DOMAIN]/cron` (e.g. https://www.pathfinder-w.space/cron)
