@@ -1,7 +1,7 @@
 **1. Run `default` *Gulp* task with your version `tag` as param.**
 
   ```
-  $ npm run gulp default -- --tag="v1.0.0"
+  $ npm run gulp default -- --tag="v1.2.1"
   ```
 
 This tasks watches for javascript file changes and will...
