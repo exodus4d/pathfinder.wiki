@@ -1,7 +1,7 @@
 **1. Run *Gulp* task `production` with your version `tag` as param.**
 
   ```
-  $ npm run gulp production -- --tag="v1.0.0"
+  $ npm run gulp production -- --tag="v1.2.1"
   ```
 
  This task will...
