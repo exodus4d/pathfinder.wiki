@@ -1,14 +1,16 @@
 You currently need the following to install pathfinder correctly:
 
-#### *Apache* or *Nginx*
+#### Server with *SSH* access
+- **Nginx** (or *Apache*)
 - **_PHP_ 7.x** or higher
+- **Composer** ([https://getcomposer.org](https://getcomposer.org))
 - **_PCRE_ 8.02** or higher (usually shipped with *PHP* package, but needs to be additionally updated on *CentOS* or *Red Hat systems*)
 - mod_rewrite and mod_headers enabled
 - **_GD_** libary (for Image plugin)
 - **_cURL_**, sockets or stream extension (for Web plugin)
 - **_Gzip_** compression
 
-> *Nginx* and *Lighttpd* configurations are also possible.
+> *Lighttpd* configurations are also possible.
 http://fatfreeframework.com/system-requirements
 
 #### Database
