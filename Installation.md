@@ -4,7 +4,7 @@ Make sure your server *environment* fulfils all [Requirements](Requirements) fir
 
 ***
 
-#### 2. Main Install
+#### 2. Get the code
 ##### Option A
 Navigate to your desired install location and `git clone` the repo: 
 
@@ -26,7 +26,17 @@ If write permission is not set correctly, you will get a `HTTP ERROR - 5xx`!
 
 ***
 
-#### 4. Server settings
+#### 4. Install dependencies
+
+Install all 3rd party dependencies *PATHFINDER* requires. *Composer* will install all stuff from `composer.json`. Run it in your **project root dir**:
+```bash
+composer install
+```
+This creates a new folder `/vendor`. Make sure your Webserver user has **read** permissions for it.
+
+***
+
+#### 5. Server settings
 Depending on your web server, there is some additional configuration work to do. Make your choice and continue with these:
 
 - Config: [*Nginx*](Nginx)
