@@ -33,6 +33,7 @@ The **pathfinder.ini** and **environment.ini** are the most important. They use 
 * `CCP_ESI_URL` - Base (root) *ESI* url: https://esi.tech.ccp.is (Swagger UI)
 * `CCP_ESI_DATASOURCE` - `tranquility` or `singularity`
 * `CCP_ESI_SCOPES` - requested ESI scopes (comma separated)
+* `CCP_ESI_SCOPES_ADMIN` - requested additional scopes for corporation admins (`/admin` SSO)
 
 ***
 
