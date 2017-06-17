@@ -1,3 +1,5 @@
+![Node Js](http://i.imgur.com/V724gwj.png)
+
 #### If you are not planning to change the codebase, you don´t have to read on.
 
 ***
