@@ -16,4 +16,6 @@ The `default` and `production` task can be configured with parameters to give yo
 
 `$ npm run gulp help` shows something like:
 
+![Gulp "help" task](http://i.imgur.com/UjrtqPV.png)
+
 
