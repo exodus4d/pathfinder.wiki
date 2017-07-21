@@ -44,20 +44,32 @@ To keep all your node packages *up2date*, you should install this module. We do 
 
 ```
 G:\webpages\exodus4d\pathfinder>npm list --depth=0
-pathfinder-eve@0.0.10 G:\webpages\exodus4d\pathfinder
-+-- critical@0.7.2
-+-- gulp@3.9.1
-+-- gulp-clean@0.3.2
-+-- gulp-gzip@1.3.0
-+-- gulp-if@2.0.1
-+-- gulp-jshint@2.0.1
-+-- gulp-notify@2.2.0
-+-- gulp-param@1.0.3
-+-- gulp-plumber@1.1.0
-+-- jshint@2.9.2
-+-- jshint-stylish@2.2.0
-+-- requirejs@2.2.0
-`-- run-sequence@1.1.5
+pathfinder-eve@1.2.4 H:\webpages\pathfinder
++-- file-extension@3.1.2
++-- flat@2.0.1
++-- gulp@4.0.0-alpha.2 (git://github.com/gulpjs/gulp.git#38246c3f8b6dbb8d4ef657183e92d90c8299e22f)
++-- gulp-brotli@1.2.0
++-- gulp-bytediff@1.0.0
++-- gulp-clean-css@3.6.0
++-- gulp-compass@2.1.0
++-- gulp-debug@3.1.0
++-- gulp-filter@5.0.0
++-- gulp-gzip@1.4.0
++-- gulp-if@2.0.2
++-- gulp-jshint@2.0.4
++-- gulp-rename@1.2.2
++-- gulp-requirejs-optimize@1.2.0
++-- gulp-sourcemaps@2.6.0
++-- gulp-uglify@3.0.0
++-- gulp-util@3.0.8
++-- jshint@2.9.5
++-- jshint-stylish@2.2.1
++-- lodash.padend@4.6.1
++-- pretty-bytes@4.0.2
++-- promised-del@1.0.2
++-- slash@1.0.0
++-- terminal-table@0.0.12
+-- uglify-es@3.0.24
 ```
 
 
