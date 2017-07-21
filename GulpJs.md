@@ -1,6 +1,8 @@
  ![Gulp JS](http://i.imgur.com/xHEq2Zv.png)
 
-There are **3** prebuild main [GulpJs](http://gulpjs.com/) tasks available for _Pathfinder_. 
+> **Hint:** Since _Pathfinder_ `v1.2.4`, the Gulp build process changed and **[GulpJs v4.0 (beta)](https://github.com/gulpjs/gulp/blob/4.0/docs/API.md)** is now the required version!
+
+There are **3** prebuild main [GulpJs](http://gulpjs.com/) tasks available in _Pathfinder_:
 
 1. `$ npm run gulp help` - Shows additional configuration options for the other 2 tasks.
 2. `$ npm run gulp default` - Is used during development (working with raw/unchanged JS files).
