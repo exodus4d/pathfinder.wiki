@@ -9,7 +9,7 @@ There are two predefined *Gulp* tasks that will help you:
 - `default` task is designed for *"continuous development"* environment
 - `production` task is designed for *"production deployment"* environment
 
-> *Gulp* is *NPM* module, therefore we need to install *Node.js* with *NPM* first.
+> *Gulp* is a *NPM* module, therefore we need to install *Node.js* with *NPM* first.
 
 **1. Install [Node.js](https://nodejs.org) `>=v6.0.1` with [NPM](https://www.npmjs.com)** `>=v3.8.6`
 
