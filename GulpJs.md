@@ -9,3 +9,11 @@ There are **3** prebuild main [GulpJs](http://gulpjs.com/) tasks available in _P
 3. `$ npm run gulp production` - Builds/concats/uglifies/compress raw JS/SCSS files for productive use.
 
 The `default` and `production` task can be configured with parameters to give you more control over the final output files.
+
+***
+
+**Example:**
+
+`$ npm run gulp help` shows something like:
+
+
