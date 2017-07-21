@@ -15,6 +15,6 @@
 - [Build process](Build-process)
   - [Node.js](Node.js)
     - [GulpJs](GulpJs)
-      - [Task: build Dev](Development-build)
-      - [Task: build Prod](Production-build)
+      - [Task: default](Development-build)
+      - [Task: production](Production-build)
   - [CSS build](CSS-build)
