@@ -1,4 +1,4 @@
-**1. Run `default` *Gulp* task during development.**
+**Run `default` *Gulp* task during development.**
 
 ```
 $ npm run gulp default
