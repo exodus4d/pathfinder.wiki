@@ -20,4 +20,8 @@ The `default` and `production` task can be configured with parameters to give yo
 
 ![Gulp "help" task](http://i.imgur.com/UjrtqPV.png)
 
+***
 
+You can see a brief summary about the main configuration flags for the task you are currently running E.g.:
+
+![Gulp config summary](http://i.imgur.com/N3Aj83D.png)
