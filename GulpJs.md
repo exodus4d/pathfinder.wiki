@@ -1,6 +1,6 @@
  ![Gulp JS](http://i.imgur.com/xHEq2Zv.png)
 
-> **Hint:** Since _Pathfinder_ `v1.2.4`, the Gulp build process changed and **[GulpJs v4.0 (beta)](https://github.com/gulpjs/gulp/blob/4.0/docs/API.md)** is now the required version!
+> **Hint:** Since _Pathfinder_ `v1.2.4`, the Gulp build process changed and **[GulpJs v4.0 (beta)](https://github.com/gulpjs/gulp/blob/4.0/docs/API.md)** is now the required version! (Read this for more information [#510](https://github.com/exodus4d/pathfinder/issues/510))
 
 There are **3** prebuild main [GulpJs](http://gulpjs.com/) tasks available in _Pathfinder_:
 
