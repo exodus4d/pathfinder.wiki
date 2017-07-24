@@ -11,7 +11,8 @@ https://github.com/exodus4d/pathfinder/issues/149#issuecomment-219225299
 **2. I get some server/PHP errors. Where can I find more information about that?**
  - All *Pathfinder* specific logging can be found in the `/logs` folder. If you can´t see any files in here, check your write permissions for this folder:
   - `error.log` - minor and major server errors
-  - `crest.log` - General *CREST* warnings/errors (e.g. *CREST* not available, timeout information,...)
+  - `esi.error.client.log` - *ESI* 4xx errors (e.g. *ESI* endpoint is deprecated,...)
+  - `esi.error.server.log` - *ESI* 5xx errors (e.g. *ESI* not available, timeout information,...)
 
 ***
 
