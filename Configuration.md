@@ -15,4 +15,8 @@ The **pathfinder.ini** and **environment.ini** are the most important. They use 
 
 > **IMPORTANT:** You can either **edit** the `*.ini` files **in place**(original files) **or** add your custom `*.ini` files to a location set in `config.ini` and overwrite default settings. Add: `conf/` dir and add config files. Create this folder in _project_root/conf_ with proper permissions!
 
+#### Custom `conf/pathfinder.ini`
 
+**DO NOT** blind copy&paste the existing file. Overwrite **only those** values you need to. Otherwise you will not get possible config changes with future updates. Keep the existing file structure intact (add section headlines e.g. `[PATHFINDER.LOGIN]`). E.g. overwrite default cookie expire value, add:
+
+``````
