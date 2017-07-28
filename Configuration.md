@@ -13,6 +13,6 @@ The **pathfinder.ini** and **environment.ini** are the most important. They use 
 
 ***
 
-> **IMPORTANT:** You can either **edit** the `*.ini` files **in place**(original files) **or** add your own `*.ini` files to a location set in `config.ini`. Default: `conf/` dir. Create this folder in _project_root/conf_ with proper permissions!
+> **IMPORTANT:** You can either **edit** the `*.ini` files **in place**(original files) **or** add your custom `*.ini` files to a location set in `config.ini` and overwrite default settings. Add: `conf/` dir and add config files. Create this folder in _project_root/conf_ with proper permissions!
 
 
