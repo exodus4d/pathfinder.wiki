@@ -5,6 +5,7 @@
   - [Apache](Apache)
   - [Help](help)
 - [Configuration](Configuration)
+  - [.ini files](INI-FILES)
   - [SSO and ESI](SSO-ESI)
   - [SMTP](SMTP)
   - [Cache](Cache)
