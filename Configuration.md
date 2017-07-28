@@ -17,6 +17,15 @@ The **pathfinder.ini** and **environment.ini** are the most important. They use 
 
 #### Custom `conf/pathfinder.ini`
 
-**DO NOT** blind copy&paste the existing file. Overwrite **only those** values you need to. Otherwise you will not get possible config changes with future updates. Keep the existing file structure intact (add section headlines e.g. `[PATHFINDER.LOGIN]`). E.g. overwrite default cookie expire value, add:
+**DO NOT** blind copy&paste the existing file. Overwrite **only those** values you need to. Otherwise you will not get possible config changes with future updates. Keep the existing file structure intact (add section headlines e.g. `[PATHFINDER.LOGIN]`). 
 
-``````
+E.g. overwrite default _cookie expire_ value, add:
+
+```
+[PATHFINDER.LOGIN]
+COOKIE_EXPIRE               =   60
+```
+
+#### Custom `conf/environment.ini`
+
+You **HAVE TO** set **all** values from the orig. `app/environment.ini` file to your custom `environment.ini` file, that belong to your `[ENVIRONMENT]` section. The orig. config file is **ignored** when `app/environment.ini` exists (even if it´s empty) - no overwriting possible.
