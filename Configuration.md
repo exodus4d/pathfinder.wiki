@@ -28,4 +28,4 @@ COOKIE_EXPIRE               =   60
 
 #### Custom `conf/environment.ini`
 
-You **HAVE TO** set **all** values from the orig. `app/environment.ini` file to your custom `environment.ini` file, that belong to your `[ENVIRONMENT]` section. The orig. config file is **ignored** when `app/environment.ini` exists (even if it´s empty) - no overwriting possible.
+You **HAVE TO** set **all** values from the orig. `app/environment.ini` file to your custom `environment.ini` file, that belong to your `[ENVIRONMENT]` section. The orig. config file is **ignored** when `conf/environment.ini` exists (even if it´s empty) - no overwriting possible.
