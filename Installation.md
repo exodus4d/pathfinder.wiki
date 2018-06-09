@@ -21,7 +21,9 @@ git clone https://github.com/exodus4d/pathfinder.git
 ***
 
 #### 3. Set permissions
-It is **absolutely necessary** to add the folders `/logs` and `/tmp/cache` on the server (even if both are empty)! They are used for logging and temporary caching. These folders need `write` permission. Set them to **`0766`**. 
+Check your project directories and change/adjust permissions. Example: [project-structure](https://github.com/exodus4d/pathfinder#project-structure)
+
+Check  `/logs` and `/tmp/cache`. Both folders will be empty at start but will be used for for logging and temporary caching. These folders need `write` permission. Set them to **`0766`**. 
 If write permission is not set correctly, you will get a `HTTP ERROR - 5xx`!
 
 ***
