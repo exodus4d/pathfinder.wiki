@@ -14,14 +14,25 @@ For larger installations **or** better performance I recommend a *in memory cach
 
 #### [Redis](https://redis.io/) setup [optional]
 
-- Install *Redis* *PHP* extension -> https://serverpilot.io/community/articles/how-to-install-the-php-redis-extension.html
-  - Check your `showinfo();`page for PHP. You should find something like:
+1. Install *Redis* *PHP* extension -> https://serverpilot.io/community/articles/how-to-install-the-php-redis-extension.html
+    - Check your `showinfo();`page for PHP. You should find something like:
 ![redis-php](http://i.imgur.com/tLRoks4.png)
-  - Go to your `/setup` page and check the **Requirements** section:
+    - Go to your `/setup` page and check the **Requirements** section:
 ![redis-requirements](http://i.imgur.com/VcwrOIL.png)
-- Install *Redis* server -> https://redis.io/topics/quickstart
-- Setup *Redis* as an **LRU (Least recently used)** cache -> https://redis.io/topics/lru-cache
-- change the `CACHE` value in your `/app/config.ini` file like this: `CACHE = redis=localhost:6379`
+2. Install *Redis* server -> https://redis.io/topics/quickstart
+3. Setup *Redis* as an **LRU (Least recently used)** cache -> https://redis.io/topics/lru-cache
+4. [optional] Set _Redis_ as default _Session_ handler for all your PHP projects on your server. Change these lines in your `php.ini`:
+    ```
+    session.save_handler  = redis
+    session.save_path     = "tcp://localhost:6380?database=0"
+    ```
+    > Hint: Default _Redis_ port is `6380`. _Redis_ spawns **15** empty databases on start. We take the first `database=0` for all global PHP session data.
+5. Change `CACHE` value in your `/app/config.ini` file like this: `CACHE = redis=localhost:6380:1`
+    ```
+    CACHE                =   redis=localhost:6380:1
+    SESSION_CACHE        =   default
+    ```
+   > Hint: We use a fresh DB `:1` for all _Pathfinder_ related cache data. Change `SESSION_CACHE` to `default` in order to use the global PHP _Session_ handler (see 4.)
 
 Check if everything is working. Go to your `/setup` page and check the **Directories** section. If the *PHP* framework is able to connect to your new *Redis* server, the `CACHE` value has changed like this:
 
