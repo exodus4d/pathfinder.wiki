@@ -1,4 +1,4 @@
-_Pathfinder_ can send E-mails by certain user actions. If you want to use this feature, you have configure _Pathfinder_ to use an existing mail server.
+_Pathfinder_ can send EMails by certain user actions. If you want to use this feature, you have configure _Pathfinder_ to use an existing mail server.
 
 Actions that send E-mails:
 
