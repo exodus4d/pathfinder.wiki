@@ -1,4 +1,4 @@
-*Pathfinder* requires *CCP´s* **SSO** authentication API to work (=>[documentation](http://eveonline-third-party-documentation.readthedocs.io/en/latest/sso/)).
+*Pathfinder* requires *CCP´s* **SSO** authentication API to work (→[documentation](http://eveonline-third-party-documentation.readthedocs.io/en/latest/sso/)).
 
 *CCP´s* *ESI* API provides a set of endpoints that feed *Pathfinder* with data (e.g. Character data, corporation data, system jump statistics,....)
 
@@ -10,7 +10,7 @@
 
 #### 1. Register installation
 
-1. Go to "**MANAGE APPLICATIONS**" -> "**CREATE NEW APPLICATION**"
+1. Go to "**MANAGE APPLICATIONS**" → "**CREATE NEW APPLICATION**"
 - Choose a **Name** of your choice for your installation (e.g. "*Pathfinder*")
 - Enter a **Description** for this installation
 - Change "**CONNECTION TYPE**" to "**Authentication & API Access**" (this will grant you access to *ESI* API endpoints)
