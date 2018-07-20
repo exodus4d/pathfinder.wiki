@@ -18,5 +18,5 @@ The *Setup Dashboard* is enabled by default and will help you setting up **and**
 
 - [*Database*](Database) Setup/Update
 - [*Cronjob*](Cronjob) Setup
-   - Setup a *Cronjob* that automatically updates your tables with the current *System-Jump/Kill* information from CCP´s API
+   - Setup a *Cronjob* that automatically updates your tables with the current *System-Jump/Kill* information from CCP´s API. This will also keeps your `eve_universe` DB up2date, where all static _EVE_ universe data is cached from _ESI_.
 - [*Security*](Security) Protext `/setup`page
