@@ -9,7 +9,7 @@ Make sure your server *environment* fulfils all [Requirements](Requirements) fir
 Navigate to your desired install location and `git clone` the repo: 
 
 ```bash
-git clone https://github.com/exodus4d/pathfinder.git
+$ git clone https://github.com/exodus4d/pathfinder.git
 ```
 
 > Make sure that "**master**" branch is selected!
@@ -30,9 +30,9 @@ If write permission is not set correctly, you will get a `HTTP ERROR - 5xx`!
 
 #### 4. Install dependencies
 
-Install all 3rd party dependencies *PATHFINDER* requires. *Composer* will install all stuff from `composer.json`. Run it in your **project root dir**:
+Install all 3rd party dependencies, *PATHFINDER* depends on. [_Composer_](https://getcomposer.org) will install all stuff from `composer.json`. Run this command in your **project root dir**:
 ```bash
-composer install
+$ composer install
 ```
 This creates a new folder `/vendor`. Make sure your Webserver user has **read** permissions for it.
 
@@ -41,5 +41,5 @@ This creates a new folder `/vendor`. Make sure your Webserver user has **read** 
 #### 5. Server settings
 Depending on your web server, there is some additional configuration work to do. Make your choice and continue with these:
 
-- Config: [*Nginx*](Nginx)
+- Config: [*Nginx*](Nginx) (recommended)
 - Config: [*Apache*](Apache)
