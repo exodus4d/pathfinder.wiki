@@ -5,8 +5,8 @@
    * `BASE` - Set the base path to your `index.php`. Leave it blank means "auto detect" which should be fine for most installations. In case you want to install it in a sub-dir (e.g. `https://www.[YOUR_DOMAIN]/pathfinder`) set this path to `/pathfinder`
    * `URL` - Set our URL (without a trailing slash).
    * `DEBUG` - Set the level of debugging (0/1/2 or 3) (This is used for logging [`/logs`] and specifies the backtrace depth) 
-   * `DB_DNS`, `DB_NAME`, `DB_USER`, `DB_PASS` - Set your database credentials (`pathfinder` database)
-   * `DB_CCP_DNS`, `DB_CCP_NAME`, `DB_CCP_USER`, `DB_CCP_PASS` - Set your databasecredentials (*EVE-ONLINE* SDE database)
+   * `DB_PF_DNS`, `DB_PF_NAME`, `DB_PF_USER`, `DB_PF_PASS` - Set your database credentials (`pathfinder` database)
+   * `DB_UNIVERSE_DNS`, `DB_UNIVERSE_NAME`, `DB_UNIVERSE_USER`, `DB_UNIVERSE_PASS` - Set your database credentials (`eve_universe` database)
    * `SMTP_*` - Set *SMTP* (E-Mail) server settings. [optional]
  
  ###### Set *SSO* credentials. Check out the [SSO and ESI](SSO_ESI) page.
@@ -28,8 +28,9 @@
    * `SHOW_SETUP_WARNING` show warning on login page if `/setup` route exists. Do **not** hide this warning unless `/setup` route is protected by e.g. *WebAuth* or *.htaccess*.
 * `[PATHFINDER.LOGIN]`
    * `COOKIE_EXPIRE` - expire age (in days) for login cookies. [read more](https://github.com/exodus4d/pathfinder/issues/138#issuecomment-216036606)
-   * `CORPORATION` - comma separated string of corporation ids that are allowed to login. (empty = "no restriction")
-   * `ALLIANCE` - comma separated string of alliance ids that are allowed to login. (empty = "no restriction")
+   * `CHARACTER` - Character whitelist. Comma separated string of character ids. (empty = "no restriction")
+   * `CORPORATION` - Corporation whitelist. Comma separated string of corporation ids. (empty = "no restriction")
+   * `ALLIANCE` - Alliance whitelist. Comma separated string of alliance ids. (empty = "no restriction")
 * `[PATHFINDER.MAP.PRIVATE]`, `[PATHFINDER.MAP.PRIVATE]`, `[PATHFINDER.MAP.ALLIANCE]`
    * `LIFETIME` - expire time (in days) until a map type will be deleted (by cronjob)
 
