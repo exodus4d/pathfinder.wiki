@@ -1,14 +1,14 @@
 *PATHFINDER* requires some static data (e.g. system jumps/kills). This data should automatically be imported by a **[cronjob](https://en.wikipedia.org/wiki/Cron).**. 
 
-You have to set up a cronjob in order to import some data, and run some DB-cleaning tasks. The setup is pretty easy and requires *SSH* access to your server. If you are not familiar with **crontab** on Unix systems, please read this [guide](https://www.digitalocean.com/community/tutorials/how-to-use-cron-to-automate-tasks-on-a-vps).
+You have to set up a cronjob in order to import some data, and run some DB-cleaning tasks. The setup is pretty easy and requires *SSH* access to your server. If you are not familiar with [**crontab**](https://www.computerhope.com/unix/ucrontab.htm) on Unix systems, → read more: [guide](https://www.digitalocean.com/community/tutorials/how-to-use-cron-to-automate-tasks-on-a-vps).
 
 You have to setup a **single** cronjob for this, that handles **all** other cronjobs (like a "*dispatcher*").
- - Cronjob URL: `[YOUR_DOMAIN]/cron` (e.g. https://www.pathfinder-w.space/cron)
- - Cronjob execution/trigger time: **every minute**
+ - Cronjob URL: `[YOUR_DOMAIN]/cron` (→ https://www.pathfinder-w.space/cron)
+ - Cronjob trigger time: **every minute**
 
 > **Hint:** 
-- If the cronjob  (`/cron`) times out, its usually OK. The Data will be continue to import in the background (async).
-- When your cronjob is set up properly, it will take up to 1h until the first data import starts.
+- If the cronjob (`/cron`) times out, its usually OK. The Data will be continue to import in the background (async).
+- If your cronjob is set up properly, it will take up to 1h until the first data import starts.
 
 ***
 
@@ -16,33 +16,20 @@ You have to setup a **single** cronjob for this, that handles **all** other cron
 
 ##### Option A - [preferred]
 
-If you have *SSH* access to your server, the best way to do this is by using `crontab* for this.
+If you have *SSH* access to your server, the best way to do this is by using **crontab** command for this.
 
 - `$ crontab -e` will show your current crontab file. Each row represents a cronjob. If you haven´t set up any cronjob bevore, it is probably empty ;)
-- Add the following line to this file. Don´t forget to replace the project path!
+- Add the following line to this file. **Don´t forget to replace the project path and 'nginx' user name!**
 
  ```
-* * * * * cd /var/www/pathfinder.com/public_html; php index.php /cron >> /var/log/cron-www/pathfinder.log 2>&1
+* * * * * cd /var/www/pathfinder.com/public_html; sudo -u nginx php index.php /cron >> /var/log/cron-www/pathfinder.log 2>&1
  ```
 
  > **Hint:** The log file path at the end is *optional*. This will log any output (e.g. errors) to a *.log file.
 
  > **Important**: Block user access to `[YOUR_DOMAIN]/cron` (e.g. by a `.htaccess` file). Crontab will trigger `index.php` bei *CLI*. If you don´t want to use `.htaccess` files (e.g. using *Nginx* server), you could alternatively edit `cron.ini` end set "web" access to "false.
 
-##### Option B
-
-If you don´t have *SSH* access for your installation (e.g. shared webhosting) but your admin interface provides cronjob options. You could try to add a new file `cron.phpx` to your webspace, which is accessible for the server. 
-
-> **Hint:** Check your `php.ini` file, if you are allowed to use `exec();`!
-
-- cron.phpx file:
-
-  ``` php
-exec('wget -qO- /dev/null [YOUR_DOMAIN]/cron &> /dev/null', $out, $result);
-  ```
-- Add this file to your Admin cronjob interface and trigger it **every minute**.
-
-##### Option C - [3rd party]
+##### Option B - [3rd party]
 
 If you don´t have the option to configure cronjobs for your webspace (e.g. shared web hoster), you can use a "3rd party" cronjob service for this. There are a lot services available e.g. [*easycron.com*](https://www.easycron.com).
 
@@ -52,6 +39,6 @@ If you don´t have the option to configure cronjobs for your webspace (e.g. shar
 
 If you want to add additional cronjobs for **Pathfinder** please read:
 
-Cronjobs in *PATHFINDER* are handled by [*xfra35/f3-cron*](https://github.com/xfra35/f3-cron), which is 3rd party extension for *Fat Free Framework*. If you are planing to add/edit custome cronjobs, you probably want to check out the documentation.
+Cronjobs in *PATHFINDER* are handled by [_xfra35/f3-cron_](https://github.com/xfra35/f3-cron), which is 3rd party extension for _Fat Free Framework_. If you are planing to add/edit custome cronjobs, you probably want to check out the documentation.
 
-You don´t have to care about the configuration for **each** job, this is already done in [cron.ini](https://github.com/exodus4d/pathfinder/blob/master/app/cron.ini). you could add your custom cronjob to this file.
+You don´t have to care about the configuration for **each** job, this is already done in [cron.ini](https://github.com/exodus4d/pathfinder/blob/master/app/cron.ini). you could add your custom cronjob at the end.
