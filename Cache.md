@@ -1,5 +1,5 @@
-*PATHFINDER* stores some cached data (*SQL* query results, *key => value* cache data) in `tmp/cache/`directory. 
-This is fine for *smaller* installations (~ 50 active users). This is the default configuration.
+*PATHFINDER* stores some cached data (*SQL* query results, *key → value* cache data) in `tmp/cache/`directory. 
+This is fine for *smaller* installations (~50 active users). This is the default configuration.
 
 For larger installations **or** better performance I recommend a *in memory cache* backend like *Redis*.
 
@@ -14,13 +14,13 @@ For larger installations **or** better performance I recommend a *in memory cach
 
 #### [Redis](https://redis.io/) setup [optional]
 
-1. Install *Redis* *PHP* extension -> https://serverpilot.io/community/articles/how-to-install-the-php-redis-extension.html
+1. Install *Redis* *PHP* extension → https://serverpilot.io/community/articles/how-to-install-the-php-redis-extension.html
     - Check your `showinfo();`page for PHP. You should find something like:
 ![redis-php](http://i.imgur.com/tLRoks4.png)
     - Go to your `/setup` page and check the **Requirements** section:
 ![redis-requirements](http://i.imgur.com/VcwrOIL.png)
-2. Install *Redis* server -> https://redis.io/topics/quickstart
-3. Setup *Redis* as an **LRU (Least recently used)** cache -> https://redis.io/topics/lru-cache
+2. Install *Redis* server → https://redis.io/topics/quickstart
+3. Setup *Redis* as an **LRU (Least recently used)** cache → https://redis.io/topics/lru-cache
 4. [optional] Set _Redis_ as default _Session_ handler for all your PHP projects on your server. Change these lines in your `php.ini`:
     ```
     session.save_handler  = redis
