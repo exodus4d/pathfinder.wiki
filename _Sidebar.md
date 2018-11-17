@@ -2,6 +2,7 @@
 - [Requirements](Requirements)
 - [Installation](Installation)
   - [Nginx](Nginx)
+    - [Subdirectory](Nginx-subdir)
   - [Apache](Apache)
   - [Help](help)
 - [Configuration](Configuration)
