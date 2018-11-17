@@ -13,6 +13,8 @@ URL       =   {{@SCHEME}}://local.pathfinder
 ##### 2.`pathfinder.conf` changes
 Here are the required **adjustments** need to be done in your existing `pathfinder.conf` file: [wiki: pathfinder.conf](https://github.com/exodus4d/pathfinder/wiki/Nginx#2-server-configuration)
 
+> Info: Read this [article](https://serversforhackers.com/c/nginx-php-in-subdirectory) for a more detailed information how it works.
+
 1. No changes made to default `location / {..}` section. (no longer used by _Pathfinder_)
 2. New `location /subdir {..}` section points to `https://www.[DOMAIN].com/subdir` URL
 3. `alias` points to your _Pathfinder_ project directory (change this to your project directory)
