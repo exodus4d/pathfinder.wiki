@@ -1,1 +1,1 @@
-gggg
+#### Subdirectory config for _Nginx_
