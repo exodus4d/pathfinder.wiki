@@ -2,15 +2,13 @@ You currently need the following to install pathfinder correctly:
 
 #### Server with *SSH* access
 - **Nginx** (or *Apache*)
-- **_PHP_** ≥ **`v7.x`**
+- **_PHP_** ≥ **`v7.2.x`**
 - [**_Composer_**](https://getcomposer.org)
 - **_PCRE_** ≥ **`v8.02`** or higher (usually shipped with *PHP* package, but needs to be additionally updated on *CentOS* or *Red Hat systems*)
 - mod_rewrite and mod_headers enabled (_Apache_ only)
 - **_Gzip_** compression enabled
 - [**_GD_**](http://php.net/manual/en/book.image.php) _PHP_ extension
 - [**_cURL_**](http://php.net/manual/en/book.curl.php) _PHP_ extension
-- [**_ZMQ_**](http://zeromq.org/bindings:php) _PHP_ extension ≥ **`v1.1.3`**
-- [**_ZeroMQ_**](http://zeromq.org/intro:get-the-software) installation ≥ **`v4.1.3`**
 
 > *Lighttpd* configurations are also possible.
 http://fatfreeframework.com/system-requirements
