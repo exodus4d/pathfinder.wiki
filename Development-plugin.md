@@ -1,5 +1,13 @@
 > **Important:** Custom plugins require _Pathfinder_ `≥ v.2.0`!
 
+- [What are "plugins"?](#what-are-plugins)
+- [Limitations for plugins](#limitations-for-plugins)
+- [Demo](#demo)
+- [Load/Install plugins](#loadinstall-plugins)
+- [Guidelines for development](#guidelines-for-development)
+
+***
+
 ### What are "plugins"?
 Plugins are **_extensions_** in form of **_UI modules_** (users can interact with) that provide some _custom features_ which are currently not implemented in _Pathfinder_. 
 
@@ -7,7 +15,7 @@ As of `≥ v.2.0` _Pathfinder_ provides a simple API for plugins where self host
 
 Just as the default modules (e.g. "_Signature reader_", "_Route finder_", "_Killboard_",…), custom plugins render its **own** UI module/panel, that relates to the current active **system** or **connection** on the map.
 
-### Limitations:
+### Limitations for plugins:
 - The "plugin system" is still `[BETA]`, the API interface for loading/updating custom plugins might change at **any** time! - Make sure to **test** your plugins after _Pathfinder_ was upgraded.
 - At this point custom plugins should not make any backend/ajax calls to _Pathfinder_! All data, a plugin has access to, can be accessed by the **_plugin API_**.
 
@@ -34,3 +42,5 @@ All custom plugins/modules are defined in `plugin.ini`.
 
 Each custom plugin must be added to the `[PLUGIN.MODULES]` section. Successfully loaded plugins can be activated by users from the "layout settings" popover (see prev images).
 
+### Guidelines for development:
+fdsfds
