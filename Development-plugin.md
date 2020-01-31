@@ -13,3 +13,15 @@ Just as the default modules (e.g. "_Signature reader_", "_Route finder_", "_Kill
 
 ### Demo
 There are two _custom_ plugins/modules available for developers, that can be activated through the "layout settings" popover. They should be used as boilerplate and demonstrate how plugins/modules interact with the the **_plugin API_**.
+
+![layout settings](https://i.imgur.com/itw4yQp.png)
+
+- **(sys) Empty** - Blank module with minimal required configuration
+- **(sys) Demo** - **_plugin API_** demonstration. 
+  - visualizes the "_life cycle_" of a module in form of called **handle methods**
+  - visualizes data update event trigger and renders updated data as JSON
+  - visualization for other event notifications e.g. "drag&drop", "sort", "lock" for it
+
+ ![Demo module](https://i.imgur.com/lKbDA55.gif)
+
+
