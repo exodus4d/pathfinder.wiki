@@ -51,13 +51,13 @@ Each custom plugin must be added to the `[PLUGIN.MODULES]` section. Successfully
 ***
 
 ### Guidelines for development:
-- **Good skills in <u>Javascript</u> development.** - Plugins are written as JS [`Class()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)-es [ECMAScript 6 (ES6)].
+- **Good skills in <u>Javascript</u> development.** → Plugins are written as JS [`Class()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)-es [ECMAScript 6 (ES6)].
 - **Honor the <u>scope</u>.** - Each plugin has its own *.js file. Stick _close_ to the methods/interface, provided by the **plugin API** to update the UI of your plugin/module. Do not change any JS code outside the scope/file of your plugin!
-- **Minimal <u>dependencies</u>.** - Plugins should be written in _vanilla JS_. Even though you can `require`any other JS file/lib from _Pathfinder´s_ core (e.g. _jQuery_,...), it is highly recommended to keep your plugins independent from other scripts. 
-- **Plugin <u>life-cycle</u>.** - Each **instance** of a plugin/module has its own life-cycle. (e.g. Clients with access to 3 maps and one active system per map handles 3 instances of a plugin). 
-- **Objects are a <u>reference type</u>.** - All map data send to a plugin/module instance is a reference. Changes(or delete) will affect other plugins and might break _Pathfinder_! You should always (deep) clone data objects before manipulation.
-- **Graceful <u>unload/destroy</u> instances.** - Since _Pathfinder_ is a [_SPA_](https://en.wikipedia.org/wiki/Single-page_application), it is important to clean up variables if they are no longer needed! Use the `beforeDestroy()` handler to unload/destroy open dialogs, active tooltips,…
-- **<u>Error handling</u>.** - You are responsible for catching _JS_ errors thrown inside a plugin/module instance. You can send UI notifications to users and/or provide alternate code to run in case of unexpected errors…. Uncaught exceptions/errors are handled by _Pathfinder´s_ default error handler → `console.error()`.
+- **Minimal <u>dependencies</u>.** → Plugins should be written in _vanilla JS_. Even though you can `require`any other JS file/lib from _Pathfinder´s_ core (e.g. _jQuery_,...), it is highly recommended to keep your plugins independent from other scripts. 
+- **Plugin "<u>life-cycle</u>".** → Each **instance** of a plugin/module has its own life-cycle. (e.g. Clients with access to 3 maps and one active system per map handles 3 instances of a plugin). 
+- **Objects are a <u>reference type</u>.** → All map data send to a plugin/module instance is a reference. Changes(or delete) will affect other plugins and might break _Pathfinder_! You should always (deep) clone data objects before manipulation.
+- **Graceful <u>unload/destroy</u> instances.** → Since _Pathfinder_ is a [_SPA_](https://en.wikipedia.org/wiki/Single-page_application), it is important to clean up variables if they are no longer needed! Use the `beforeDestroy()` handler to unload/destroy open dialogs, active tooltips,…
+- **<u>Error handling</u>.** → You are responsible for catching _JS_ errors thrown inside a plugin/module instance. You can send UI notifications to users and/or provide alternate code to run in case of unexpected errors…. Uncaught exceptions/errors are handled by _Pathfinder´s_ default error handler → `console.error()`.
 
 
 |    	| life-cycle 	| plugin handler        	| expected return value                                                                                                                                                                                                             	| trigger                                                                                                                     	|
