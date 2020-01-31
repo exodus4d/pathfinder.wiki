@@ -24,17 +24,19 @@ Just as the default modules (e.g. "_Signatures_", "_Routes_", "_Killboard_",…)
 ***
 
 ### Demo:
-There are two _custom_ plugins/modules available for developers, that can be activated through the "layout settings" popover. They should be used as boilerplate and demonstrate how plugins/modules interact with the the **_plugin API_**.
+There are two _custom_ plugins/modules available for developers by default, that can be activated through the "layout settings" popover. They should be used as boilerplate and demonstrate how plugins/modules interact with the the **_plugin API_**.
 
 ![layout settings](https://i.imgur.com/itw4yQp.png)
 
 - **"(sys) Empty"** - Blank module with minimal/base configuration
+
+    ![Empty module](https://i.imgur.com/7P7G8MV.png)
 - **"(sys) Demo"** - Demo of the **_plugin API_**
   - shows the **"_life-cycle_"** of a module in form of plugin **handler/methods**
   - visualization of render/update/destroy handlers for current plugin/module instance
   - visualization of other event handlers e.g. "drag&drop", "sort", "lock"
 
- ![Demo module](https://i.imgur.com/lKbDA55.gif)
+   ![Demo module](https://i.imgur.com/lKbDA55.gif)
 
 ***
 
