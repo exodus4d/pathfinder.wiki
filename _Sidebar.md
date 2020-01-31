@@ -14,6 +14,8 @@
   - [Database](Database)
   - [Cronjob](Cronjob)
   - [Security](Security)
+- [Development](Development)
+  - [Custom Plugins](Development-plugin)
 - [Build process](Build-process)
   - [CSS build](CSS-build)
   - [Node.js](Node.js)
