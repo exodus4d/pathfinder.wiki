@@ -7,11 +7,11 @@ As of `≥ v.2.0` _Pathfinder_ provides a simple API for plugins where self host
 
 Just as the default modules (e.g. "_Signature reader_", "_Route finder_", "_Killboard_",…), custom plugins render its **own** UI module/panel, that relates to the current active **system** or **connection** on the map.
 
-### Limitations
+### Limitations:
 - The "plugin system" is still `[BETA]`, the API interface for loading/updating custom plugins might change at **any** time! - Make sure to **test** your plugins after _Pathfinder_ was upgraded.
 - At this point custom plugins should not make any backend/ajax calls to _Pathfinder_! All data, a plugin has access to, can be accessed by the **_plugin API_**.
 
-### Demo
+### Demo:
 There are two _custom_ plugins/modules available for developers, that can be activated through the "layout settings" popover. They should be used as boilerplate and demonstrate how plugins/modules interact with the the **_plugin API_**.
 
 ![layout settings](https://i.imgur.com/itw4yQp.png)
@@ -24,4 +24,13 @@ There are two _custom_ plugins/modules available for developers, that can be act
 
  ![Demo module](https://i.imgur.com/lKbDA55.gif)
 
+### Load/Install plugins:
+All custom plugins/modules are defined in `plugin.ini`. 
+
+> Like all other *.ini files, you can add a new `plugin.ini` to a custom dir (see `CONF.CUSTOM = conf/` in `config.ini`) to overwrite settings from the default `plugin.ini`. This prevents _GIT_ conflicts inside an *.ini file, when _Pathfinder_ gets updated (e.g. `git pull`).
+
+#### `plugin.ini`:
+`MODULES_ENABLED = 1` is a global trigger that enables the _plugin loader_. 
+
+Each custom plugin must be added to the `[PLUGIN.MODULES]` section. Successfully loaded plugins can be activated by users from the "layout settings" popover (see prev images).
 
