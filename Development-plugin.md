@@ -43,4 +43,7 @@ All custom plugins/modules are defined in `plugin.ini`.
 Each custom plugin must be added to the `[PLUGIN.MODULES]` section. Successfully loaded plugins can be activated by users from the "layout settings" popover (see prev images).
 
 ### Guidelines for development:
-fdsfds
+- **Good skills in _Javascript_ development.** - Plugins are written as JS [`Class`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)es [ECMAScript 6 (ES6)].
+- **Honor the _scope_.** - Each plugin has its own *.js file. Stick _close_ to the methods/interface, provided by the **plugin API** to update the UI of your plugin/module. Do not change any JS code outside the scope/file of your plugin!
+- **Reduce dependencies.** - Plugins should be written in _vanilla JS_. Even though you could `require`any other JS file/lib from _Pathfinder_ core (e.g. _jQuery_,...) it is highly recommended to keep your plugins independent. 
+- **
