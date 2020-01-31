@@ -1,0 +1,1 @@
+This section is only relevant for developers who either plan to develop their own **custom plugins** for _Pathfinder_ or want to make other code changes.
