@@ -16,6 +16,7 @@
   - [Security](Security)
 - [Development](Development)
   - [Plugins](Plugins)
+    - [Plugin API](Plugin-API)
   - [Build process](Build-process)
     - [CSS build](CSS-build)
     - [Node.js](Node.js)
