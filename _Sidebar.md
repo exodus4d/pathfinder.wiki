@@ -15,7 +15,7 @@
   - [Cronjob](Cronjob)
   - [Security](Security)
 - [Development](Development)
-  - [Plugins](Plugins)
+  - [Plugins [BETA]](Plugins)
     - [Plugin API](Plugin-API)
   - [Build process](Build-process)
     - [CSS build](CSS-build)
