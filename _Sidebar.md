@@ -18,7 +18,6 @@
   - [Plugins [BETA]](Plugins)
     - [Plugin API](Plugin-API)
   - [Build process](Build-process)
-    - [CSS build](CSS-build)
     - [Node.js](Node.js)
       - [GulpJs](GulpJs)
         - [Task: default](Development-build)
