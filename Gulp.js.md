@@ -8,7 +8,7 @@ There are **3** main [_Gulp.js_](http://gulpjs.com/) tasks:
 
 - `$ npm run gulp help` - Shows additional configuration options for the other 2 tasks.
 - `$ npm run gulp default` - Is used during development (working with raw/unchanged JS files).
-- `$ npm run gulp production` - Builds/concats/uglifies/compress raw JS/SCSS files for productive use.
+- `$ npm run gulp production` - Builds/concats/uglifies/compress raw JS/SCSS files for deployment.
 
 The `default` and `production` task can be configured with parameters to give you more control over the final output files.
 
