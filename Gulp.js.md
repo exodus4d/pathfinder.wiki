@@ -77,8 +77,14 @@ The unique `[VERSION_TAG]` dir in dist path ensures "cache busting" is working c
 
 ### More examples [advanced]:
 
-`$ npm run gulp default -- --jsUglify=true --gzip=true` - Change defaults: uglify raw Js files, create Gzip files
+Change defaults: uglify raw Js files, create Gzip files
+```
+$ npm run gulp default -- --jsUglify=true --gzip=true
+```
 
-`$ npm run gulp default -- --jsSourcemaps=true --brotli=true` - Change defaults: create Js sourcemap files, create Brotli files
+Change defaults: create Js sourcemap files, create Brotli files
+```
+$ npm run gulp default -- --jsSourcemaps=true --brotli=true
+```
 
 You can combine all option flags, listed on the [help](#gulp-help) task, in order to overwrite the default settings. This can be helpful when testing multiple output combinations. 
