@@ -4,4 +4,5 @@ There are many goals that will be achieved with automated builds:
 - All \*.js files are combined to a **single** file, containing all required dependencies. This helps to reduce HTTP requests for any single file.
 - The build \*.js files will be *uglyfied* and *minimized* (~80% reduction in file size)
 - `Source maps` are generated automatically for each build \.js file
-- *SCSS* code is transfered into *CSS* and will be minified as well
+- *SCSS* code is translated into *CSS* and will be minified as well
+- Images are converted into *.webp, or resized for different screen resolutions
