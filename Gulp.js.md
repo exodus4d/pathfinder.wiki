@@ -15,8 +15,11 @@ The `default` and `production` task can be configured with parameters to give yo
 ***
 
 ### gulp help:
+Run `help` _Gulp_ task.
 
-`$ npm run gulp help` shows something like:
+```
+$ npm run gulp help
+```
 
 ![Gulp "help" task](https://i.imgur.com/7Oei75F.png)
 
@@ -27,14 +30,14 @@ You can see a brief summary about the main configuration flags for the task you 
 ***
 
 ### gulp default:
-**Run `default` *Gulp* task during development.**
+Run `default` _Gulp_ task during development.
 
 ```
 $ npm run gulp default
 ```
 
-This tasks watches for _Javascript/SCSS/image_ file changes and will…
-- … clean `dist` folders `./public/[js|css|img]/[VERSION_TAG]`
+This tasks watches for JS/SCSS/image file changes and will…
+- … clean dist folders `./public/[js|css|img]/[VERSION_TAG]`
 - … init file watcher for `./js/**/*.js`, `./scss/**/*.scss` and `./img/**/*.*` file changes
 - … run [JSHint](https://jshint.com/docs)
 - … copy **raw** JS files to `./public/js/[VERSION_TAG]/**/*.js`
@@ -48,14 +51,14 @@ This tasks watches for _Javascript/SCSS/image_ file changes and will…
 ***
 
 ### gulp production:
-**Run `production` _Gulp_ task.**
+Run `production` _Gulp_ task.
 
 ```
 $ npm run gulp production
 ```
 
 This task will…
-- … clean `dist` folders `./public/[js|css|img]/[VERSION_TAG]`
+- … clean dist folders `./public/[js|css|img]/[VERSION_TAG]`
 - … run [JSHint](https://jshint.com/docs)
 - … run _RequireJs_ optimizer (concat JS files into modules) ([gulp-requirejs-optimize](https://github.com/jlouns/gulp-requirejs-optimize))
 - … uglify JS files ([uglify-es](https://www.npmjs.com/package/uglify-es))
