@@ -19,6 +19,6 @@
     - [Plugin API](Plugin-API)
   - [Build process](Build-process)
     - [Node.js](Node.js)
-    - [GulpJs](GulpJs)
+    - [Gulp.js](Gulp.js)
       - [Task: default](Development-build)
       - [Task: production](Production-build)
