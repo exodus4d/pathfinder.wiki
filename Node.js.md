@@ -1,4 +1,6 @@
-![Node JS](https://i.imgur.com/SSdezri.png)
+<p align="center">
+  <img width="350" height="136" src="https://i.imgur.com/unFYdRz.png"/>
+</p>
 
 _If you are not planning to change the codebase, you don´t have to read on._
 
