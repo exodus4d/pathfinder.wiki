@@ -6,7 +6,7 @@ _If you are not planning to change the codebase, you don´t have to read on._
 
 ***
 
-*PATHFINDER* comes along with a simple, [*Gulp*](http://gulpjs.com) based, build process.
+*PATHFINDER* comes along with a simple, [*Gulp*](https://gulpjs.com) based, build process.
 
 > *Gulp* is a *NPM* module, therefore we need to install *Node.js* with *NPM* first.
 
