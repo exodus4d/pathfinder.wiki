@@ -4,7 +4,7 @@
 
 ***
 
-There are **3** main [_Gulp.js_](http://gulpjs.com/) tasks:
+There are **3** main [_Gulp.js_](http://gulpjs.com/) tasks defined in [gulpfile.js](https://github.com/exodus4d/pathfinder/blob/62dc991760e3d0bfde078affde20a3fcc6ed2360/gulpfile.js#L1135-L1195):
 
 - `$ npm run gulp help` - Shows additional configuration options for the other 2 tasks.
 - `$ npm run gulp default` - Is used during development (working with raw/unchanged JS files).
