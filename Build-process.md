@@ -6,3 +6,7 @@ There are many goals that will be achieved with automated builds:
 - Source maps are generated for _Javascript_ and _CSS_ files
 - Pre-compressed _Gzip_ and _Brotli_ versions are generated (~80% reduction in file size)
 - Images are converted into *.webp, or resized for different screen resolutions
+
+#### Build requirements:
+- [Node.js + npm](Node.js)
+- [GraphicsMagick ](http://www.graphicsmagick.org/README.html#installation)
