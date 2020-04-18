@@ -37,7 +37,7 @@ This tasks watches for _Javascript/SCSS/image_ file changes and will…
 - … clean `dist` folders `./public/[js|css|img]/[VERSION_TAG]`
 - … init file watcher for `./js/**/*.js`, `./scss/**/*.scss` and `./img/**/*.*` file changes
 - … run [JSHint](https://jshint.com/docs)
-- … copy **raw** JS files from `./js` to `./public/js/[VERSION_TAG]/` folder
+- … copy **raw** JS files to `./public/js/[VERSION_TAG]/**/*.js`
 - … build `./public/css/[VERSION_TAG]/*.css`
 - … generate `./public/img/[VERSION_TAG]/**/*.*`
 
@@ -57,19 +57,18 @@ $ npm run gulp production
 This task will…
 - … clean `dist` folders `./public/[js|css|img]/[VERSION_TAG]`
 - … run [JSHint](https://jshint.com/docs)
-- … run _RequireJs_ optimizer ([gulp-requirejs-optimize](https://github.com/jlouns/gulp-requirejs-optimize))
-   - concat JS files into modules
+- … run _RequireJs_ optimizer (concat JS files into modules) ([gulp-requirejs-optimize](https://github.com/jlouns/gulp-requirejs-optimize))
 - … uglify JS files ([uglify-es](https://www.npmjs.com/package/uglify-es))
 - … generate JS sourcemaps ([gulp-sourcemaps](https://www.npmjs.com/package/gulp-sourcemaps))
 - … generate _Gzip_ versions for build CSS/JS files ([gulp-gzip](https://www.npmjs.com/package/gulp-gzip))
 - … generate _Brotli_ versions for build CSS/JS files ([gulp-brotli](https://www.npmjs.com/package/gulp-brotli))
-- … copy build files `./js/**/*.js` to `public/js/[VERSION_TAG]/` folder for production deployment
-   - [VERSION_TAG] is your current _Pathfinder_ version. The default version is read from `app/pathfinder.ini` and should not be changed.
-- … build `./public/css/pathfinder.css`
+- … copy JS files to `./public/js/[VERSION_TAG]/**/*.js`
+- … build `./public/css/[VERSION_TAG]/*.css`
+- … generate `./public/img/[VERSION_TAG]/**/*.*`
  
 > The `production` task may take some seconds (30+ seconds)!
-As a result, you should have all generated \*.js files ready for deployment in the `dist` folder.
-The unique version `tag` in this path should ensure that "cache busting" is working correct.
+As a result, you should have all generated files ready for deployment in the `./public` folder.
+The unique `[VERSION_TAG]` dir in dist path ensures "cache busting" is working correct.
 
 ***
 
