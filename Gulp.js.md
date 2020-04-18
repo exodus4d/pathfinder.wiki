@@ -4,7 +4,7 @@
 
 ***
 
-There are **3** prebuild main [_Gulp.js_](http://gulpjs.com/) tasks available in _Pathfinder_:
+There are **3** main [_Gulp.js_](http://gulpjs.com/) tasks available in _Pathfinder_:
 
 - `$ npm run gulp help` - Shows additional configuration options for the other 2 tasks.
 - `$ npm run gulp default` - Is used during development (working with raw/unchanged JS files).
