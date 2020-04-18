@@ -33,11 +33,11 @@ You can see a brief summary about the main configuration flags for the task you 
 $ npm run gulp default
 ```
 
-This tasks watches for _Javascript/SCSS_ file changes and will…
+This tasks watches for _Javascript/SCSS/image_ file changes and will…
 - … clean `dist` folders `./public/[js|css|img]/[VERSION_TAG]`
 - … init file watcher for `./js/**/*.js`, `./scss/**/*.scss` and `./img/**/*.*` file changes
-- … run [JSHint](https://jshint.com/docs) for all changed javascript files
-- … copy **raw** javascript files from `./js` to `/public/js/[VERSION_TAG]/` folder
+- … run [JSHint](https://jshint.com/docs)
+- … copy **raw** JS files from `./js` to `./public/js/[VERSION_TAG]/` folder
 - … build `./public/css/[VERSION_TAG]/*.css`
 - … generate `./public/img/[VERSION_TAG]/**/*.*`
 
@@ -56,13 +56,13 @@ $ npm run gulp production
 
 This task will…
 - … clean `dist` folders `./public/[js|css|img]/[VERSION_TAG]`
-- … run [jsHint](http://jshint.com/docs)
+- … run [JSHint](https://jshint.com/docs)
 - … run _RequireJs_ optimizer ([gulp-requirejs-optimize](https://github.com/jlouns/gulp-requirejs-optimize))
-   - concat Js files into modules
-- … uglify Js files ([uglify-es](https://www.npmjs.com/package/uglify-es))
-- … generate Js sourcemaps ([gulp-sourcemaps](https://www.npmjs.com/package/gulp-sourcemaps))
-- … generate Gzip versions for build Css/Js files ([gulp-gzip](https://www.npmjs.com/package/gulp-gzip))
-- … generate Brotli versions for build Css/Js files ([gulp-brotli](https://www.npmjs.com/package/gulp-brotli))
+   - concat JS files into modules
+- … uglify JS files ([uglify-es](https://www.npmjs.com/package/uglify-es))
+- … generate JS sourcemaps ([gulp-sourcemaps](https://www.npmjs.com/package/gulp-sourcemaps))
+- … generate _Gzip_ versions for build CSS/JS files ([gulp-gzip](https://www.npmjs.com/package/gulp-gzip))
+- … generate _Brotli_ versions for build CSS/JS files ([gulp-brotli](https://www.npmjs.com/package/gulp-brotli))
 - … copy build files `./js/**/*.js` to `public/js/[VERSION_TAG]/` folder for production deployment
    - [VERSION_TAG] is your current _Pathfinder_ version. The default version is read from `app/pathfinder.ini` and should not be changed.
 - … build `./public/css/pathfinder.css`
