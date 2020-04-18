@@ -12,6 +12,7 @@ There are **3** main [_Gulp.js_](http://gulpjs.com/) tasks:
 
 The `default` and `production` task can be configured with parameters to give you more control over the final output files.
 
+> **Important:** Build tasks will also generate/optimize images from `./img` folder and save the generated images in `./public/img/[VERSION_TAG]/` dir. Therefore you need to install [_GraphicsMagick_](http://www.graphicsmagick.org/).
 ***
 
 ### gulp help:
@@ -72,6 +73,8 @@ This task will…
 > The `production` task may take some seconds (30+ seconds)!
 As a result, you should have all generated files ready for deployment in the `./public` folder.
 The unique `[VERSION_TAG]` dir in dist path ensures "cache busting" is working correct.
+
+![final output - gulp production](https://i.imgur.com/5n64ZnG.png)
 
 ***
 
