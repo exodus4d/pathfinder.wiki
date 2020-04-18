@@ -20,5 +20,3 @@
   - [Build process](Build-process)
     - [Node.js](Node.js)
     - [Gulp.js](Gulp.js)
-      - [Task: default](Development-build)
-      - [Task: production](Production-build)
