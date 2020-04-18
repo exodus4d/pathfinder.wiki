@@ -1,4 +1,4 @@
-![Node JS](http://i.imgur.com/V724gwj.png)
+![Node JS](https://i.imgur.com/SSdezri.png)
 
 _If you are not planning to change the codebase, you don´t have to read on._
 
