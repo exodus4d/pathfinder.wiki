@@ -1,18 +1,14 @@
 ![Node JS](http://i.imgur.com/V724gwj.png)
 
-#### If you are not planning to change the codebase, you don´t have to read on.
+_If you are not planning to change the codebase, you don´t have to read on._
 
 ***
 
 *PATHFINDER* comes along with a simple, [*Gulp*](http://gulpjs.com) based, build process.
-There are some predefined *Gulp* tasks that will help you:
-- `default` task is designed for *"continuous development"* environment
-- `production` task is designed for *"production deployment"* environment
-- `images`task for image processing. It is also a sub-task which is triggered by `default` and `production`
 
 > *Gulp* is a *NPM* module, therefore we need to install *Node.js* with *NPM* first.
 
-**1. Install [Node.js](https://nodejs.org) ≥ `v12.16.0` with [NPM](https://www.npmjs.com)** ≥ `v6.13.4`
+**1. Install [Node.js](https://nodejs.org)** ≥ `v12.16.0` **with [NPM](https://www.npmjs.com)** ≥ `v6.13.4`
 
 > Hint: The *Windows* installer of *Node.js* will install *NPM* as well. You don´t have to install *NPM* afterwards.
 
