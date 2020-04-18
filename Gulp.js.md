@@ -34,15 +34,16 @@ $ npm run gulp default
 ```
 
 This tasks watches for _Javascript/SCSS_ file changes and will…
- - … clean temp `dist` folder (`./public/js/x.x.x`)
- - … init file watcher for `./js/**/*.js` and `./scss/**/*.scss` file changes
- - … run [JSHint](https://jshint.com/docs) for all changed javascript files
- - … copy **raw** javascript files from `./js` to `/public/js/[VERSION_TAG]/` folder
-   - [VERSION_TAG] is your current _Pathfinder_ version. The default version is read from `app/pathfinder.ini` and should not be changed.
+- … clean temp `dist` folder (`./public/js/x.x.x`)
+- … init file watcher for `./js/**/*.js` and `./scss/**/*.scss` file changes
+- … run [JSHint](https://jshint.com/docs) for all changed javascript files
+- … copy **raw** javascript files from `./js` to `/public/js/[VERSION_TAG]/` folder
 - … build `./public/css/[VERSION_TAG]/*.css`
 - … generate `./public/img/[VERSION_TAG]/**/*.*`
 
-> **Hint:** `npm run gulp` runs a "script" named "gulp" (this is defined in the "scripts" section in the `package.json`). This ensures that your **local** gulp installation is used (`node_modules/.bin/gulp`). If you already have a **global** installation of *Gulp*, it is not used. 
+`[VERSION_TAG]` is your _Pathfinder_ version. The current version is read from `app/pathfinder.ini` and should not be changed.
+
+> **Hint:** `npm run gulp` runs a 'script' named 'gulp' (this is defined in the 'scripts' section in the `package.json`). This ensures that your **local** gulp installation is used (`node_modules/.bin/gulp`). If you already have a **global** installation of *Gulp*, it is not used. 
 
 ***
 
@@ -56,4 +57,4 @@ This tasks watches for _Javascript/SCSS_ file changes and will…
 
 `$ npm run gulp default -- --jsSourcemaps=true --brotli=true` - Change defaults: create Js sourcemap files, create Brotli files
 
-You can combine all option flags, listed on the [help](#gulp-help) `help` task, in order to overwrite the default settings. This can be helpful when testing multiple output combinations. 
+You can combine all option flags, listed on the [help](#gulp-help) task, in order to overwrite the default settings. This can be helpful when testing multiple output combinations. 
